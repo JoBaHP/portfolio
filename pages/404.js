@@ -1,50 +1,25 @@
-import Head from "next/head";
 import Link from "next/link";
-import { HiOutlineChevronDoubleUp } from "react-icons/hi";
+import Seo from "../components/Seo";
 
-export default function Custom404() {
+export default function NotFound() {
   return (
-    <div>
-      <Head>
-        <title>404 - Page Not Found | Jovan Raosavljevic</title>
-        <meta name="description" content="Page not found" />
-        <meta name="robots" content="noindex, nofollow" />
-      </Head>
-
-      <div className="w-full min-h-screen flex items-center justify-center dark:bg-[#050505] transition-colors duration-300">
-        <div className="max-w-[600px] mx-auto px-4 text-center">
-          <div className="mb-8">
-            <h1 className="text-9xl font-bold text-[#5651e5] mb-4">404</h1>
-            <h2 className="text-4xl font-bold text-gray-700 dark:text-gray-200 mb-4">
-              Page Not Found
-            </h2>
-            <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
-              Oops! The page you&apos;re looking for doesn&apos;t exist or has been moved.
-            </p>
-          </div>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Link href="/">
-              <button className="px-8 py-4 shadow-xl shadow-gray-400 dark:shadow-gray-700 rounded-xl uppercase bg-gradient-to-r from-[#5651e5] to-[#709dff] text-white font-semibold hover:scale-105 transition-transform duration-300">
-                Go Home
-              </button>
+    <>
+      <Seo title="Page not found" description="This page doesn't exist." path="/404" noindex />
+      <section className="flex min-h-[80svh] items-center justify-center px-4 pt-20 text-center">
+        <div className="max-w-xl">
+          <p className="text-8xl font-bold text-brand sm:text-9xl dark:text-brand-2">404</p>
+          <h1 className="mt-4 text-3xl sm:text-4xl">Page not found</h1>
+          <p className="mt-4 text-lg">The page you&apos;re looking for doesn&apos;t exist or has been moved.</p>
+          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <Link href="/" className="btn btn-primary w-full sm:w-auto">
+              Go home
             </Link>
-            <Link href="/#projects">
-              <button className="px-8 py-4 bg-white dark:bg-[#111827] text-gray-700 dark:text-gray-200 shadow-xl shadow-gray-400 dark:shadow-gray-700 rounded-xl uppercase font-semibold hover:scale-105 transition-transform duration-300">
-                View Projects
-              </button>
-            </Link>
-          </div>
-
-          <div className="mt-12">
-            <Link href="/">
-              <div className="inline-block rounded-full shadow-lg shadow-gray-400 dark:shadow-gray-700 p-4 cursor-pointer hover:scale-110 ease-in duration-300">
-                <HiOutlineChevronDoubleUp className="text-[#5651e5]" size={40} />
-              </div>
+            <Link href="/#projects" className="btn btn-secondary w-full sm:w-auto">
+              View projects
             </Link>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </>
   );
 }

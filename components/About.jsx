@@ -1,70 +1,55 @@
 import Image from "next/image";
 import Link from "next/link";
+import { profile, snYears } from "../data/profile";
 
-const About = () => {
+export default function About() {
   return (
-    <div
-      id="about"
-      className="w-full md:min-h-screen p-2 flex items-center py-16 dark:bg-[#050505]"
-    >
-      <div className="max-w-[1240px] m-auto md:grid grid-cols-3 gap-8">
-        <div className="col-span-2">
-          <p className="uppercase text-xl tracking-widest text-[#5651e5]">
-            About
+    <section id="about" aria-labelledby="about-title" className="section grid items-center gap-12 md:grid-cols-3">
+      <div className="md:col-span-2">
+        <p className="eyebrow">About</p>
+        <h2 id="about-title" className="py-4">
+          Who I am
+        </h2>
+        <div className="space-y-4 text-lg leading-relaxed">
+          <p>
+            I&apos;m a ServiceNow developer at {profile.employer}. For the past {snYears} years I&apos;ve built
+            self-service portals for the business customers of managed IT, telecoms and cloud providers. Most of my work
+            lives in Service Portal: custom widgets, reusable AngularJS directives, Service Catalog forms, integrations
+            with the tools those customers already use, and Script Includes that keep each customer account&apos;s data
+            separate.
           </p>
-          <h2 className="py-4">Who I Am</h2>
-          <p className="py-2 text-gray-600 dark:text-gray-300">
-            / / Software engineer, lifelong learner, language enthusiast, and sports fan
+          <p>
+            I care about the details users notice: fast, accessible interfaces that work with a keyboard and a screen
+            reader, and themes that match each client&apos;s brand. I&apos;m a ServiceNow Certified System
+            Administrator.
           </p>
-          <p className="py-2 text-gray-600 dark:text-gray-300">
-            For the past 3+ years I’ve been a ServiceNow developer — building,
-            customizing, and integrating solutions across ITSM and related
-            modules. I work with GlideRecord, AngularJS Service Portal widgets,
-            Flow Designer, IntegrationHub, Business Rules, Client Scripts, Script
-            Includes, UI Policies/Actions, Catalog Items, and REST/SOAP
-            integrations, keeping implementations aligned with platform best
-            practices.
+          <p>
+            I came to software from a different direction. I spent years as a sports professional for international
+            companies, including four years on Royal Caribbean cruise ships. In 2019 I started editing the HTML and CSS
+            of a small business website I ran, and those few edits turned into a love for programming. I studied Java at
+            FTN Informatika in Novi Sad, freelanced building React and Next.js sites, and joined POPX in 2022.
           </p>
-          <p className="py-2 text-gray-600 dark:text-gray-300">
-            I hold multiple ServiceNow certifications, including Certified System
-            Administrator (CSA) and Certified Application Specialist credentials,
-            and I stay current with release upgrades to deliver maintainable,
-            secure solutions.
+          <p>
+            Outside work I still build full-stack apps with Next.js, TypeScript and PostgreSQL. I speak Serbian, English
+            and Spanish.
           </p>
-          <p className="py-2 text-gray-600 dark:text-gray-300">
-            I have spent the last 10 years as a sports professional working for
-            international companies. I have always had a knack for technology
-            and working with computers. In 2019 I started working with HTML and
-            CSS to make some minor edits on a small business website that I was
-            operating. What I thought was just a few small edits turned into a
-            love for programming.
-          </p>
-          <p className="py-2 text-gray-600 dark:text-gray-300">
-            Fascinated with how intricate programming can be, I was quickly drawn
-            to learn more. I started with Java fundamentals, then gravitated
-            toward building interactive interfaces with JavaScript. Freelance
-            projects across different industries followed, and today I spend my
-            time creating experiences with React, Next.js, Firebase, and the
-            ServiceNow platform while always learning what’s next.
-          </p>
-          <Link href="/#projects" aria-label="Navigate to projects section">
-            <p className="py-2 text-gray-600 dark:text-gray-300 underline cursor-pointer">
-              Check out some of my latest projects.
-            </p>
-          </Link>
         </div>
-        <div className="w-full h-auto m-auto shadow-xl shadow-gray-400 dark:shadow-gray-700 rounded-xl flex items-center justify-center p-4 hover:scale-105 ease-in duration-300">
-          <Image
-            src="/assets/personal.jpg"
-            alt="Picture of the author"
-            className="rounded-xl"
-            width={400}
-            height={400}
-          />
-        </div>
+        <Link
+          href="/#projects"
+          className="mt-6 inline-block font-semibold text-brand underline-offset-4 hover:underline dark:text-brand-2"
+        >
+          See what I&apos;ve built →
+        </Link>
       </div>
-    </div>
+      <div className="card mx-auto max-w-sm p-4 transition duration-300 hover:scale-[1.03]">
+        <Image
+          src="/assets/personal.jpg"
+          alt="Portrait of Jovan Raosavljevic"
+          className="rounded-xl"
+          width={400}
+          height={400}
+        />
+      </div>
+    </section>
   );
-};
-
-export default About;
+}

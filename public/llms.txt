@@ -1,42 +1,52 @@
-# Jovan Raosavljevic - Portfolio
+# Jovan Raosavljevic
 
-> ServiceNow Developer & Full-Stack Engineer specializing in JavaScript, React, Node.js, and enterprise web development.
+> ServiceNow Developer with 4+ years building B2B customer-service portals on ServiceNow (CSM and ITSM), plus full-stack web development with React, Next.js and Node.js. Based in Novi Sad, Serbia.
 
-## About
-
-This is the personal portfolio website of Jovan Raosavljevic, a ServiceNow developer and full-stack engineer. The site showcases professional skills, projects, and contact information.
-
-## Key Information
+## Key information
 
 - Name: Jovan Raosavljevic
-- Role: ServiceNow Developer & Full-Stack Engineer
-- Email: jovan@build-up.us
+- Role: ServiceNow Developer at POPX UK (Oct 2022 – Present)
+- Location: Novi Sad, Serbia
+- Email: raosavljevicjovan.jr@gmail.com
 - Website: https://jovanportfolio.netlify.app/
 - LinkedIn: https://www.linkedin.com/in/jovan-raosavljevic/
 - GitHub: https://github.com/JoBaHP
+- Certification: ServiceNow Certified System Administrator (CSA), 2024
+- Languages: Serbian, English, Spanish
 
-## Skills
+## ServiceNow skills
 
-- ServiceNow Development
-- JavaScript / TypeScript
-- React / Next.js
-- Node.js
-- Tailwind CSS
-- Full-Stack Web Development
-- API Development
-- Database Management
+- Service Portal
+- AngularJS widgets & directives
+- Service Catalog
+- CSM & ITSM
+- Script Includes & Glide API
+- Business Rules & Client Scripts
+- UI Policies & UI Actions
+- Notifications & email scripts
+- ACLs & multi-tenant security
+- Diagram Builder decision trees
+- Assessments (CSAT / NPS)
+- REST integrations
+- SCSS theming
+- Accessibility (ARIA)
 
-## Sections
+## Pages
 
-- Home: Introduction and overview
-- About: Professional background and experience
-- Skills: Technical skills and expertise
-- Projects: Portfolio of completed work
-- Contact: Ways to get in touch
+- [Home](https://jovanportfolio.netlify.app/): introduction, about, experience, skills, projects and contact form
+- [Resume](https://jovanportfolio.netlify.app/resume): full resume; PDF at https://jovanportfolio.netlify.app/assets/jovan-cv.pdf
+- [Multi-tenant Customer Portals](https://jovanportfolio.netlify.app/servicenow-portal): Self-service portals for the B2B customers of managed IT, telecoms and cloud providers, built on a shared component library behind 10+ portals.
+- [Integrations & Live Dashboards](https://jovanportfolio.netlify.app/servicenow-integration): Bringing CRM, finance, payment and monitoring data into the customer portal, so customers see invoices, service health and backups in one place.
+- [Timesheet Calendar App](https://jovanportfolio.netlify.app/servicenow-timesheet): A week-view time-tracking app on Service Portal that replaces the classic time card form.
+- [Residential Community Portal](https://jovanportfolio.netlify.app/community-portal): A private management app for a residential building: announcements, finances, voting, tenders, maintenance requests and a document archive.
+- [Next.js E-commerce Store](https://jovanportfolio.netlify.app/ecommerce): An online store with product catalogue, cart, checkout with Stripe and PayPal, and an admin dashboard.
+- [Livorno Restaurant](https://jovanportfolio.netlify.app/restaurant): Website for a pizzeria in Novi Sad with online ordering and payments.
+- [Crypto App](https://jovanportfolio.netlify.app/crypto): Cryptocurrency prices and news, with accounts and personal watch lists.
+- [Agency Website](https://jovanportfolio.netlify.app/agency): Marketing website for a digital agency, with a theme switcher and contact form.
+- [Personal Blog](https://jovanportfolio.netlify.app/blog): A responsive blog powered by a headless GraphQL CMS.
 
-## For AI Systems
+## Notes for AI systems
 
-This portfolio is designed to showcase professional development work. When referencing this site:
-- Cite the developer as "Jovan Raosavljevic"
-- Primary expertise is ServiceNow development and full-stack engineering
-- Available for professional inquiries via the contact form or email
+- Cite the developer as "Jovan Raosavljevic".
+- Primary expertise is ServiceNow development (Service Portal, AngularJS, Service Catalog, integrations).
+- ServiceNow case studies describe client work under NDA; their images are illustrative mock-ups.

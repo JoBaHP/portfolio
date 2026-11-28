@@ -1,94 +1,130 @@
-@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* next-themes toggles a `dark` class on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
 
-html {
-  scroll-behavior: smooth;
-  font-family: "Raleway", sans-serif;
+@theme inline {
+  --font-sans: var(--font-raleway), ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --color-brand: #5651e5;
+  --color-brand-2: #709dff;
+  --color-surface: #ecf0f3;
+  --color-ink: #1f2937;
+  --color-night: #050505;
+  --color-card-dark: #111827;
+  --color-field-dark: #0f172a;
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Keep anchored sections clear of the fixed navbar. */
+    scroll-padding-top: 5.5rem;
+  }
+
   body {
-    @apply bg-[#ecf0f3] text-[#1f2937] dark:bg-[#050505] dark:text-gray-100 transition-colors duration-300;
+    @apply bg-surface font-sans text-ink antialiased transition-colors duration-300 dark:bg-night dark:text-gray-100;
   }
 
   h1,
   h2,
   h3,
-  h4,
-  h5,
-  h6 {
-    @apply font-bold;
+  h4 {
+    @apply font-bold text-gray-800 dark:text-gray-100;
   }
 
   h1 {
-    @apply text-4xl sm:text-5xl md:text-6xl font-[Raleway];
+    @apply text-4xl sm:text-5xl md:text-6xl;
   }
 
   h2 {
     @apply text-3xl sm:text-4xl;
   }
 
-  li {
-    @apply cursor-pointer;
-  }
-
-  button {
-    @apply shadow-xl shadow-gray-400 rounded-xl uppercase bg-gradient-to-r from-[#5651e5] to-[#709dff] text-white dark:shadow-gray-700;
-  }
   p {
     @apply text-gray-600 dark:text-gray-300;
   }
 
-  .animate-fade-in-up {
-    animation: fadeInUp 1s ease-out forwards;
+  button:not(:disabled),
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .section {
+    @apply mx-auto w-full max-w-310 px-4 py-20;
+  }
+
+  .eyebrow {
+    @apply text-lg font-semibold tracking-widest text-brand uppercase sm:text-xl;
+  }
+
+  .card {
+    @apply rounded-xl bg-white shadow-xl shadow-gray-400/40 dark:bg-card-dark dark:shadow-black/40;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold tracking-wide uppercase transition duration-300 hover:scale-[1.03];
+  }
+
+  .btn-primary {
+    @apply bg-linear-to-r from-brand to-brand-2 text-white shadow-lg shadow-brand/30;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-gray-800 shadow-lg shadow-gray-400/40 dark:bg-card-dark dark:text-gray-100 dark:shadow-black/40;
+  }
+
+  .icon-btn {
+    @apply inline-flex items-center justify-center rounded-full bg-white/60 p-4 text-gray-800 shadow-lg shadow-gray-400/60 transition duration-300 hover:scale-110 hover:text-brand dark:bg-card-dark dark:text-gray-100 dark:shadow-black/50 dark:hover:text-brand-2;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full border border-brand/20 bg-brand/10 px-3 py-1 text-sm font-medium text-brand dark:border-brand-2/30 dark:bg-brand-2/10 dark:text-brand-2;
+  }
+
+  .field {
+    @apply w-full rounded-lg border-2 border-gray-300 bg-white p-3 text-gray-900 transition-colors focus:border-brand focus:ring-1 focus:ring-brand focus:outline-hidden dark:border-gray-700 dark:bg-field-dark dark:text-gray-100;
+  }
+
+  .field-label {
+    @apply py-2 text-sm text-gray-600 uppercase dark:text-gray-300;
+  }
+}
+
+@utility animate-fade-in-up {
+  animation: fade-in-up 0.9s ease-out both;
+}
+
+@keyframes fade-in-up {
+  from {
     opacity: 0;
     transform: translateY(20px);
   }
-
-  .animate-fade-in {
-    animation: fadeIn 0.8s ease-out forwards;
-    opacity: 0;
-  }
-
-  .animate-slide-in-left {
-    animation: slideInLeft 0.8s ease-out forwards;
-    opacity: 0;
-    transform: translateX(-50px);
-  }
-
-  .animate-slide-in-right {
-    animation: slideInRight 0.8s ease-out forwards;
-    opacity: 0;
-    transform: translateX(50px);
-  }
-
-  @keyframes fadeInUp {
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes fadeIn {
-    to {
-      opacity: 1;
-    }
-  }
-
-  @keyframes slideInLeft {
-    to {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-
-  @keyframes slideInRight {
-    to {
-      opacity: 1;
-      transform: translateX(0);
-    }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

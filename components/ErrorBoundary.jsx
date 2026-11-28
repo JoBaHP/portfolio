@@ -19,9 +19,7 @@ class ErrorBoundary extends Component {
       return (
         <div className="flex items-center justify-center min-h-screen bg-[#ecf0f3] dark:bg-[#050505]">
           <div className="max-w-md p-8 bg-white dark:bg-[#111827] rounded-xl shadow-xl">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4">
-              Oops! Something went wrong
-            </h2>
+            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4">Oops! Something went wrong</h2>
             <p className="text-gray-600 dark:text-gray-300 mb-6">
               We encountered an unexpected error. Please try refreshing the page.
             </p>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration of a customer self-service portal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5651e5"/>
+      <stop offset="1" stop-color="#709dff"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#3730a3"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1e1b4b" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="90" y="60" width="1020" height="580" rx="18" fill="#fff" filter="url(#sh)"/>
+    <!-- window chrome -->
+    <circle cx="122" cy="88" r="7" fill="#f87171"/><circle cx="145" cy="88" r="7" fill="#fbbf24"/><circle cx="168" cy="88" r="7" fill="#34d399"/>
+    <rect x="420" y="78" width="360" height="20" rx="10" fill="#f1f5f9"/>
+    <!-- portal header -->
+    <rect x="90" y="112" width="1020" height="56" fill="#fff"/>
+    <rect x="122" y="128" width="34" height="24" rx="6" fill="#5651e5"/>
+    <rect x="166" y="134" width="110" height="12" rx="6" fill="#1e293b"/>
+    <rect x="640" y="134" width="70" height="12" rx="6" fill="#cbd5e1"/>
+    <rect x="730" y="134" width="70" height="12" rx="6" fill="#cbd5e1"/>
+    <rect x="820" y="134" width="70" height="12" rx="6" fill="#cbd5e1"/>
+    <rect x="910" y="134" width="70" height="12" rx="6" fill="#cbd5e1"/>
+    <circle cx="1060" cy="140" r="16" fill="#e0e7ff"/>
+    <!-- hero -->
+    <rect x="90" y="168" width="1020" height="150" fill="url(#hero)"/>
+    <text x="600" y="220" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">How can we help today?</text>
+    <rect x="370" y="242" width="460" height="46" rx="23" fill="#fff"/>
+    <circle cx="398" cy="265" r="9" fill="none" stroke="#94a3b8" stroke-width="3"/>
+    <rect x="420" y="259" width="180" height="12" rx="6" fill="#e2e8f0"/>
+    <rect x="752" y="248" width="70" height="34" rx="17" fill="#5651e5"/>
+    <!-- quick action tiles -->
+    <g>
+      <rect x="130" y="342" width="220" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="170" cy="380" r="20" fill="#e0e7ff"/><path d="M162 380h16M170 372v16" stroke="#5651e5" stroke-width="4" stroke-linecap="round"/>
+      <text x="150" y="428" font-size="16" font-weight="700" fill="#1e293b">Raise a case</text>
+      <rect x="370" y="342" width="220" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="410" cy="380" r="20" fill="#dcfce7"/><path d="M401 380l7 7 12-14" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="390" y="428" font-size="16" font-weight="700" fill="#1e293b">My tickets</text>
+      <rect x="610" y="342" width="220" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="650" cy="380" r="20" fill="#fef3c7"/><rect x="640" y="372" width="20" height="16" rx="3" fill="none" stroke="#d97706" stroke-width="4"/>
+      <text x="630" y="428" font-size="16" font-weight="700" fill="#1e293b">Order services</text>
+      <rect x="850" y="342" width="220" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="890" cy="380" r="20" fill="#e0f2fe"/><path d="M882 372h16M882 380h16M882 388h10" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+      <text x="870" y="428" font-size="16" font-weight="700" fill="#1e293b">Knowledge</text>
+    </g>
+    <!-- open cases table -->
+    <text x="130" y="488" font-size="16" font-weight="700" fill="#1e293b">My open cases</text>
+    <rect x="130" y="502" width="940" height="1" fill="#e2e8f0"/>
+    <g>
+      <rect x="130" y="518" width="90" height="12" rx="6" fill="#94a3b8"/><rect x="250" y="518" width="360" height="12" rx="6" fill="#cbd5e1"/>
+      <rect x="760" y="512" width="100" height="24" rx="12" fill="#dbeafe"/><text x="810" y="529" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">In progress</text>
+      <rect x="940" y="518" width="120" height="12" rx="6" fill="#e2e8f0"/>
+      <rect x="130" y="560" width="90" height="12" rx="6" fill="#94a3b8"/><rect x="250" y="560" width="290" height="12" rx="6" fill="#cbd5e1"/>
+      <rect x="760" y="554" width="100" height="24" rx="12" fill="#fef3c7"/><text x="810" y="571" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">Awaiting info</text>
+      <rect x="940" y="560" width="120" height="12" rx="6" fill="#e2e8f0"/>
+      <rect x="130" y="602" width="90" height="12" rx="6" fill="#94a3b8"/><rect x="250" y="602" width="330" height="12" rx="6" fill="#cbd5e1"/>
+      <rect x="760" y="596" width="100" height="24" rx="12" fill="#dcfce7"/><text x="810" y="613" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Resolved</text>
+      <rect x="940" y="602" width="120" height="12" rx="6" fill="#e2e8f0"/>
+    </g>
+  </g>
+</svg>

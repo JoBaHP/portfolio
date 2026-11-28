@@ -1,58 +1,37 @@
 import Link from "next/link";
-import { AiOutlineMail } from "react-icons/ai";
-import { BsFillPersonLinesFill } from "react-icons/bs";
-import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { HiOutlineDocumentDownload } from "react-icons/hi";
+import { profile, snYears } from "../data/profile";
+import SocialLinks from "./SocialLinks";
 
-
-const Header = () => {
+export default function Header() {
   return (
-    <div id="home" className=" dark:bg-black w-full h-screen text-center">
-      <div className="max-w-[1240px] w-full h-full mx-auto p-2 flex justify-center items-center">
-        <div>
-          <h1 className="py-4 text-gray-700 dark:text-gray-200">
-            Hi, I&#39;m <span className="text-[#5651e5]">Jovan</span>
-          </h1>
-          <h1 className="py-2 text-gray-700 dark:text-gray-200 animate-fade-in-up">
-            ServiceNow & Full‑Stack Developer
-          </h1>
-          <p className="py-4 text-gray-600 dark:text-gray-300 sm:max-w-[70%] m-auto">
-            Full‑time ServiceNow developer (3+ years). Building full‑stack web
-            applications and websites in my free time.
-          </p>
-          <div className="flex items-center justify-between max-w-[330px] m-auto py-4">
-            <a
-              href="https://www.linkedin.com/in/jovan-raosavljevic/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <div className="rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300">
-                <FaLinkedinIn />
-              </div>
-            </a>
-            <a
-              href="https://github.com/JoBaHP"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <div className="rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300">
-                <FaGithub />
-              </div>
-            </a>
-            <Link href="/#contact">
-              <div className="rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300">
-                <AiOutlineMail />
-              </div>
-            </Link>
-            <Link href="/resume">
-              <div className="rounded-full shadow-lg shadow-gray-400 p-6 cursor-pointer hover:scale-110 ease-in duration-300">
-                <BsFillPersonLinesFill />
-              </div>
-            </Link>
-          </div>
+    <section id="home" className="flex min-h-svh items-center pt-20 text-center">
+      <div className="mx-auto w-full max-w-310 px-4">
+        <p className="eyebrow animate-fade-in-up">
+          {profile.role} · {profile.location}
+        </p>
+        <h1 className="mt-4 animate-fade-in-up text-gray-700 dark:text-gray-200">
+          Hi, I&apos;m <span className="text-brand dark:text-brand-2">{profile.firstName}</span>
+        </h1>
+        <p className="mt-4 animate-fade-in-up text-2xl font-bold text-gray-700 sm:text-3xl dark:text-gray-200">
+          I build customer portals on ServiceNow.
+        </p>
+        <p className="mx-auto mt-6 max-w-2xl animate-fade-in-up text-lg">
+          {snYears} years at {profile.employer} building Service Portal widgets, AngularJS directives, Service Catalog
+          experiences and integrations for managed IT, telecoms and cloud providers. I build full-stack web apps with
+          React and Next.js on the side.
+        </p>
+        <div className="mt-10 flex animate-fade-in-up flex-col items-center justify-center gap-4 sm:flex-row">
+          <Link href="/#projects" className="btn btn-primary w-full sm:w-auto">
+            View my work
+          </Link>
+          <a href={profile.cv} target="_blank" rel="noopener noreferrer" className="btn btn-secondary w-full sm:w-auto">
+            <HiOutlineDocumentDownload size={18} aria-hidden="true" />
+            Download CV
+          </a>
         </div>
+        <SocialLinks className="mt-10 animate-fade-in-up justify-center" />
       </div>
-    </div>
+    </section>
   );
-};
-
-export default Header;
+}

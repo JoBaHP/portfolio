@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration of a weekly timesheet calendar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5651e5"/>
+      <stop offset="1" stop-color="#709dff"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1e1b4b" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="90" y="60" width="1020" height="580" rx="18" fill="#fff" filter="url(#sh)"/>
+    <circle cx="122" cy="88" r="7" fill="#f87171"/><circle cx="145" cy="88" r="7" fill="#fbbf24"/><circle cx="168" cy="88" r="7" fill="#34d399"/>
+    <!-- toolbar -->
+    <text x="130" y="152" font-size="24" font-weight="700" fill="#1e293b">My timesheet</text>
+    <rect x="330" y="130" width="34" height="30" rx="8" fill="#f1f5f9"/><path d="M352 137l-8 8 8 8" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="378" y="152" font-size="16" font-weight="700" fill="#334155">Week 48</text>
+    <rect x="456" y="130" width="34" height="30" rx="8" fill="#f1f5f9"/><path d="M468 137l8 8-8 8" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="804" y="126" width="128" height="38" rx="10" fill="#fff" stroke="#c7d2fe" stroke-width="2"/>
+    <text x="868" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#4f46e5">Copy week</text>
+    <rect x="946" y="126" width="124" height="38" rx="10" fill="#5651e5"/>
+    <text x="1008" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Submit</text>
+    <!-- grid header -->
+    <rect x="130" y="186" width="940" height="44" rx="10" fill="#f8fafc"/>
+    <g font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">
+      <text x="210" y="213" text-anchor="start">Task</text>
+      <text x="470" y="213">Mon</text><text x="550" y="213">Tue</text><text x="630" y="213">Wed</text>
+      <text x="710" y="213">Thu</text><text x="790" y="213">Fri</text><text x="870" y="213">Sat</text>
+      <text x="950" y="213">Sun</text><text x="1030" y="213">Total</text>
+    </g>
+    <!-- rows -->
+    <g font-size="14" font-weight="700" text-anchor="middle">
+      <g>
+        <rect x="150" y="250" width="12" height="40" rx="6" fill="#5651e5"/>
+        <rect x="176" y="256" width="170" height="12" rx="6" fill="#334155"/><rect x="176" y="276" width="110" height="9" rx="4.5" fill="#cbd5e1"/>
+        <rect x="438" y="252" width="64" height="36" rx="8" fill="#e0e7ff"/><text x="470" y="275" fill="#4338ca">4.0</text>
+        <rect x="518" y="252" width="64" height="36" rx="8" fill="#e0e7ff"/><text x="550" y="275" fill="#4338ca">6.0</text>
+        <rect x="598" y="252" width="64" height="36" rx="8" fill="#e0e7ff"/><text x="630" y="275" fill="#4338ca">3.5</text>
+        <rect x="678" y="252" width="64" height="36" rx="8" fill="#e0e7ff"/><text x="710" y="275" fill="#4338ca">5.0</text>
+        <rect x="758" y="252" width="64" height="36" rx="8" fill="#e0e7ff"/><text x="790" y="275" fill="#4338ca">4.0</text>
+        <rect x="838" y="252" width="64" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <rect x="918" y="252" width="64" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="1030" y="275" fill="#1e293b">22.5</text>
+      </g>
+      <g>
+        <rect x="150" y="314" width="12" height="40" rx="6" fill="#0ea5e9"/>
+        <rect x="176" y="320" width="140" height="12" rx="6" fill="#334155"/><rect x="176" y="340" width="90" height="9" rx="4.5" fill="#cbd5e1"/>
+        <rect x="438" y="316" width="64" height="36" rx="8" fill="#e0f2fe"/><text x="470" y="339" fill="#0369a1">2.0</text>
+        <rect x="518" y="316" width="64" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <rect x="598" y="316" width="64" height="36" rx="8" fill="#e0f2fe"/><text x="630" y="339" fill="#0369a1">3.0</text>
+        <rect x="678" y="316" width="64" height="36" rx="8" fill="#e0f2fe"/><text x="710" y="339" fill="#0369a1">2.0</text>
+        <rect x="758" y="316" width="64" height="36" rx="8" fill="#fff" stroke="#5651e5" stroke-width="2.5"/><text x="790" y="339" fill="#1e293b">2.5</text>
+        <rect x="838" y="316" width="64" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <rect x="918" y="316" width="64" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="1030" y="339" fill="#1e293b">9.5</text>
+      </g>
+      <g>
+        <rect x="150" y="378" width="12" height="40" rx="6" fill="#f59e0b"/>
+        <rect x="176" y="384" width="120" height="12" rx="6" fill="#334155"/><rect x="176" y="404" width="80" height="9" rx="4.5" fill="#cbd5e1"/>
+        <rect x="438" y="380" width="64" height="36" rx="8" fill="#fef3c7"/><text x="470" y="403" fill="#b45309">2.0</text>
+        <rect x="518" y="380" width="64" height="36" rx="8" fill="#fef3c7"/><text x="550" y="403" fill="#b45309">2.0</text>
+        <rect x="598" y="380" width="64" height="36" rx="8" fill="#fef3c7"/><text x="630" y="403" fill="#b45309">1.5</text>
+        <rect x="678" y="380" width="64" height="36" rx="8" fill="#fef3c7"/><text x="710" y="403" fill="#b45309">1.0</text>
+        <rect x="758" y="380" width="64" height="36" rx="8" fill="#fef3c7"/><text x="790" y="403" fill="#b45309">1.5</text>
+        <rect x="838" y="380" width="64" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <rect x="918" y="380" width="64" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="1030" y="403" fill="#1e293b">8.0</text>
+      </g>
+    </g>
+    <rect x="150" y="442" width="230" height="36" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="265" y="465" text-anchor="middle" font-size="14" font-weight="700" fill="#64748b">+ Add task</text>
+    <!-- totals -->
+    <rect x="130" y="506" width="940" height="1" fill="#e2e8f0"/>
+    <g font-size="14" font-weight="700" text-anchor="middle" fill="#1e293b">
+      <text x="210" y="540" text-anchor="start">Daily total</text>
+      <text x="470" y="540">8.0</text><text x="550" y="540">8.0</text><text x="630" y="540">8.0</text>
+      <text x="710" y="540">8.0</text><text x="790" y="540">8.0</text><text x="870" y="540" fill="#94a3b8">0</text>
+      <text x="950" y="540" fill="#94a3b8">0</text><text x="1030" y="540" fill="#4f46e5">40.0</text>
+    </g>
+    <rect x="430" y="566" width="560" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="430" y="566" width="560" height="10" rx="5" fill="#5651e5"/>
+    <text x="210" y="576" font-size="13" fill="#64748b">40 of 40 hours logged</text>
+  </g>
+</svg>
