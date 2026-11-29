@@ -13,9 +13,11 @@ export default function About() {
         <div className="space-y-4 text-lg leading-relaxed">
           <p>
             I&apos;m a ServiceNow developer at {profile.employer}. For the past {snYears} years I&apos;ve built
-            self-service portals for the business customers of managed IT, telecoms and cloud providers. Most of my work
-            lives in Service Portal: custom widgets, reusable AngularJS directives, Service Catalog forms, integrations
-            with the tools those customers already use, and Script Includes that keep each customer account&apos;s data
+            self-service portals for the business customers of managed IT, telecoms and cloud providers, across Customer
+            Service Management, IT Service Management and Strategic Portfolio Management: cases, incidents, problems,
+            changes, requests, demands, projects and time cards. Most of my work lives in Service Portal: custom
+            widgets, reusable AngularJS directives, record producers, decision trees, integrations with the tools those
+            customers already use, and the Script Includes and ACLs that keep each customer account&apos;s data
             separate.
           </p>
           <p>

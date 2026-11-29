@@ -16,20 +16,54 @@
 
 ## ServiceNow skills
 
+- Case management
+- Major issue management
+- Accounts, contacts & account teams
+- Install base, entitlements & contracts
+- Customer SLAs
+- Outage notifications & service status
+- Customer Service Portal
+- Knowledge base & community
+- Appointment booking
+- Omnichannel & AWA
+- Playbooks
+- CSM Configurable Workspace
+- Proactive Customer Service Operations
+- Decision trees (Diagram Builder)
+- CSAT / NPS surveys
+- Incident & major incident management
+- Problem management
+- Change management (CAB, change calendar)
+- Standard changes & proposals
+- Request management & Service Catalog
+- Record producers
+- Order guides & variable sets
+- Service Level Management
+- CMDB
+- Asset management
+- Knowledge management
+- On-call scheduling
+- Virtual Agent
+- Performance Analytics
+- Service Operations Workspace
+- Employee Center
+- Demand management
+- Project portfolio management
+- Time card management
+- Script Includes
+- Business Rules
+- Client Scripts
+- UI Policies & UI Actions
+- ACLs
+- GlideRecord / GlideAggregate
+- Company masquerading
+- Notifications & email scripts
+- REST integrations
 - Service Portal
 - AngularJS widgets & directives
-- Service Catalog
-- CSM & ITSM
-- Script Includes & Glide API
-- Business Rules & Client Scripts
-- UI Policies & UI Actions
-- Notifications & email scripts
-- ACLs & multi-tenant security
-- Diagram Builder decision trees
-- Assessments (CSAT / NPS)
-- REST integrations
 - SCSS theming
 - Accessibility (ARIA)
+- Highcharts dashboards
 
 ## Pages
 

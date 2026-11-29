@@ -17,9 +17,9 @@ export default function Header() {
           I build customer portals on ServiceNow.
         </p>
         <p className="mx-auto mt-6 max-w-2xl animate-fade-in-up text-lg">
-          {snYears} years at {profile.employer} building Service Portal widgets, AngularJS directives, Service Catalog
-          experiences and integrations for managed IT, telecoms and cloud providers. I build full-stack web apps with
-          React and Next.js on the side.
+          {snYears} years at {profile.employer} building customer portals across CSM, ITSM and SPM: Service Portal
+          widgets, AngularJS directives, Service Catalog experiences and integrations for managed IT, telecoms and cloud
+          providers. I build full-stack web apps with React and Next.js on the side.
         </p>
         <div className="mt-10 flex animate-fade-in-up flex-col items-center justify-center gap-4 sm:flex-row">
           <Link href="/#projects" className="btn btn-primary w-full sm:w-auto">

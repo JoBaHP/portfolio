@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { servicenowSkills, techSkills } from "../data/profile";
+import { servicenowSkillGroups, techSkills } from "../data/profile";
 
 export default function Skills() {
   return (
@@ -9,18 +9,29 @@ export default function Skills() {
         What I work with
       </h2>
 
-      <div className="card mt-4 p-6">
-        <h3 className="text-lg">ServiceNow platform</h3>
-        <ul className="mt-4 flex flex-wrap gap-2">
-          {servicenowSkills.map((skill) => (
-            <li key={skill} className="chip">
-              {skill}
-            </li>
-          ))}
-        </ul>
+      <h3 className="mt-4 text-xl">ServiceNow</h3>
+      <div className="mt-4 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
+        {servicenowSkillGroups.map((group, i, groups) => (
+          <div
+            key={group.title}
+            className={`card p-6 ${i < 2 ? "lg:col-span-3" : "lg:col-span-2"} ${
+              i === groups.length - 1 ? "md:col-span-2" : ""
+            }`}
+          >
+            <h4 className="text-lg">{group.title}</h4>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {group.items.map((skill) => (
+                <li key={skill} className="chip">
+                  {skill}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
 
-      <ul className="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-4">
+      <h3 className="mt-12 text-xl">Technologies</h3>
+      <ul className="mt-4 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-4">
         {techSkills.map(({ name, icon }) => (
           <li
             key={name}

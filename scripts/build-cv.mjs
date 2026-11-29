@@ -5,7 +5,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { education, experience, profile, site, snYears } from "../data/profile.js";
+import { education, experience, profile, servicenowSkillGroups, site, snYears } from "../data/profile.js";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const htmlPath = `${root}cv/cv.html`;
@@ -13,25 +13,11 @@ const pdfPath = `${root}public/assets/jovan-cv.pdf`;
 
 const PHONE = { display: "+381 64 936 8989", href: "tel:+381649368989" };
 
-const SUMMARY = `ServiceNow developer with ${snYears} years building B2B customer-service portals on CSM and ITSM
-for managed IT, telecoms and cloud providers. I design and build Service Portal widgets and reusable AngularJS
-directives, Service Catalog experiences, integrations and live dashboards, with a focus on accessible, multi-tenant
-and maintainable solutions. Background in full-stack web development with React, Next.js and Node.js.`;
-
-// Shorter than the site's list so the sidebar fits on one A4 page.
-const SN_SKILLS = [
-  "Service Portal",
-  "AngularJS widgets & directives",
-  "Service Catalog",
-  "CSM & ITSM",
-  "Script Includes & Glide API",
-  "Business Rules & Client Scripts",
-  "Notifications & email scripts",
-  "ACLs & multi-tenant security",
-  "Diagram Builder & Assessments",
-  "REST integrations & dashboards",
-  "SCSS theming & accessibility",
-];
+const SUMMARY = `ServiceNow developer with ${snYears} years building B2B customer-service portals across CSM, ITSM
+and SPM (cases, incidents, problems, changes, requests, demands, projects and time cards) for managed IT, telecoms and
+cloud providers. I build Service Portal widgets and reusable AngularJS directives, server- and client-side scripts,
+integrations and live dashboards, with a focus on accessible, multi-tenant and maintainable solutions. Background in
+full-stack web development with React, Next.js and Node.js.`;
 
 const WEB_SKILLS = [
   "JavaScript",
@@ -48,7 +34,6 @@ const WEB_SKILLS = [
   "PostgreSQL",
   "MySQL",
   "MongoDB",
-  "REST APIs",
   "Git",
 ];
 
@@ -65,6 +50,9 @@ function icon(name) {
 }
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// Inline list whose items never break mid-item: "A · B · C".
+const inlineList = (items) =>
+  items.map((item, i) => `<span class="item">${esc(item)}${i < items.length - 1 ? " ·" : ""}</span>`).join(" ");
 const hostname = (url) => url.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
 const contacts = [
@@ -100,20 +88,22 @@ const html = `<!doctype html>
 
   /* Sidebar */
   .side { background: linear-gradient(90deg, #5fdbe6 0%, #2e9fd8 45%, #0b4fb3 100%); color: #fff; padding: 11mm 8mm 8mm 9mm; }
-  .photo { width: 50mm; height: 52mm; object-fit: cover; object-position: 50% 18%; display: block; margin: 0 auto 6mm 1mm; }
+  .photo { width: 50mm; height: 47mm; object-fit: cover; object-position: 50% 18%; display: block; margin: 0 auto 6mm 1mm; }
   .contact { list-style: none; display: grid; gap: 1.7mm; }
   .contact li { display: flex; align-items: center; gap: 3mm; font-size: 8pt; font-weight: 300; word-break: break-all; }
   .contact .ic { flex: none; width: 5.2mm; height: 5.2mm; border-radius: 1mm; background: #fff; display: grid; place-items: center; }
   .contact .ic svg { width: 3mm; height: 3mm; fill: #0b4fb3; }
   .contact a { text-decoration: underline; text-underline-offset: 2px; }
-  .side h2 { font-size: 11.5pt; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 5.5mm 0 2.6mm; padding-bottom: 1.4mm; border-bottom: 0.5mm solid rgba(255,255,255,.9); }
+  .side h2 { font-size: 11.5pt; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 5mm 0 2.4mm; padding-bottom: 1.4mm; border-bottom: 0.5mm solid rgba(255,255,255,.9); }
   .cert strong { display: block; font-size: 9.2pt; font-weight: 600; line-height: 1.3; }
   .cert span { font-size: 8pt; font-weight: 300; }
   .side h3 { font-size: 8.6pt; font-weight: 600; margin: 0 0 1.2mm; }
   .side ul.list { list-style: none; font-weight: 300; }
   .side ul.list li { padding: 0.25mm 0; }
   .side ul.cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3mm; }
-  .side .group + .group { margin-top: 3mm; }
+  .side .group + .group { margin-top: 2mm; }
+  .side p.inline { font-weight: 300; font-size: 7.9pt; line-height: 1.38; }
+  .side .item { white-space: nowrap; }
   .lang li span { opacity: .85; }
 
   /* Main column */
@@ -132,8 +122,9 @@ const html = `<!doctype html>
   .job .meta .company { font-weight: 500; }
   .job h3 { font-size: 10.6pt; font-weight: 600; color: #1a202c; margin-top: 0.4mm; }
     .job ul { margin-top: 1.2mm; padding-left: 3.6mm; }
-  .job li { margin-top: 0.7mm; text-align: justify; }
+  .job li { margin-top: 0.7mm; }
   .job li::marker { color: #0b4fb3; }
+  .job li strong { font-weight: 600; color: #1a202c; }
   .courses { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
   .courses strong { display: block; font-weight: 500; font-size: 8.6pt; }
   .courses span { color: #4a5568; }
@@ -159,19 +150,16 @@ const html = `<!doctype html>
     </div>
 
     <h2>Expertise</h2>
-    <div class="group">
-      <h3>ServiceNow</h3>
-      <ul class="list">${SN_SKILLS.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
-    </div>
-    <div class="group">
-      <h3>Web development</h3>
-      <ul class="list cols">${WEB_SKILLS.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
-    </div>
+    ${servicenowSkillGroups
+      .map(
+        (g) =>
+          `<div class="group"><h3>${esc(g.short)}</h3><p class="inline">${inlineList(g.cvItems ?? g.items)}</p></div>`,
+      )
+      .join("\n    ")}
+    <div class="group"><h3>Web development</h3><p class="inline">${inlineList(WEB_SKILLS)}</p></div>
 
     <h2>Languages</h2>
-    <ul class="list lang">${profile.languages
-      .map((l) => `<li>${esc(l.name)}${l.level ? ` <span>· ${esc(l.level)}</span>` : ""}</li>`)
-      .join("")}</ul>
+    <p class="inline">${inlineList(profile.languages.map((l) => (l.level ? `${l.name} (${l.level.split(" ")[0].toLowerCase()})` : l.name)))}</p>
   </aside>
 
   <main class="main">
@@ -186,7 +174,7 @@ const html = `<!doctype html>
           (job) => `<li class="job">
         <div class="meta"><span class="period">${esc(job.period)}</span><span class="company">${esc(job.company)}${job.location ? ` · ${esc(job.location)}` : ""}</span></div>
         <h3>${esc(job.role)}</h3>
-        <ul>${job.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>
+        <ul>${(job.cvHighlights ?? job.highlights).map((h) => `<li>${typeof h === "string" ? esc(h) : `<strong>${esc(h.label)}:</strong> ${esc(h.cvText ?? h.text)}`}</li>`).join("")}</ul>
       </li>`,
         )
         .join("\n      ")}

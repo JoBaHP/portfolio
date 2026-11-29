@@ -22,20 +22,22 @@
 
   /* Sidebar */
   .side { background: linear-gradient(90deg, #5fdbe6 0%, #2e9fd8 45%, #0b4fb3 100%); color: #fff; padding: 11mm 8mm 8mm 9mm; }
-  .photo { width: 50mm; height: 52mm; object-fit: cover; object-position: 50% 18%; display: block; margin: 0 auto 6mm 1mm; }
+  .photo { width: 50mm; height: 47mm; object-fit: cover; object-position: 50% 18%; display: block; margin: 0 auto 6mm 1mm; }
   .contact { list-style: none; display: grid; gap: 1.7mm; }
   .contact li { display: flex; align-items: center; gap: 3mm; font-size: 8pt; font-weight: 300; word-break: break-all; }
   .contact .ic { flex: none; width: 5.2mm; height: 5.2mm; border-radius: 1mm; background: #fff; display: grid; place-items: center; }
   .contact .ic svg { width: 3mm; height: 3mm; fill: #0b4fb3; }
   .contact a { text-decoration: underline; text-underline-offset: 2px; }
-  .side h2 { font-size: 11.5pt; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 5.5mm 0 2.6mm; padding-bottom: 1.4mm; border-bottom: 0.5mm solid rgba(255,255,255,.9); }
+  .side h2 { font-size: 11.5pt; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 5mm 0 2.4mm; padding-bottom: 1.4mm; border-bottom: 0.5mm solid rgba(255,255,255,.9); }
   .cert strong { display: block; font-size: 9.2pt; font-weight: 600; line-height: 1.3; }
   .cert span { font-size: 8pt; font-weight: 300; }
   .side h3 { font-size: 8.6pt; font-weight: 600; margin: 0 0 1.2mm; }
   .side ul.list { list-style: none; font-weight: 300; }
   .side ul.list li { padding: 0.25mm 0; }
   .side ul.cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3mm; }
-  .side .group + .group { margin-top: 3mm; }
+  .side .group + .group { margin-top: 2mm; }
+  .side p.inline { font-weight: 300; font-size: 7.9pt; line-height: 1.38; }
+  .side .item { white-space: nowrap; }
   .lang li span { opacity: .85; }
 
   /* Main column */
@@ -54,8 +56,9 @@
   .job .meta .company { font-weight: 500; }
   .job h3 { font-size: 10.6pt; font-weight: 600; color: #1a202c; margin-top: 0.4mm; }
     .job ul { margin-top: 1.2mm; padding-left: 3.6mm; }
-  .job li { margin-top: 0.7mm; text-align: justify; }
+  .job li { margin-top: 0.7mm; }
   .job li::marker { color: #0b4fb3; }
+  .job li strong { font-weight: 600; color: #1a202c; }
   .courses { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
   .courses strong { display: block; font-weight: 500; font-size: 8.6pt; }
   .courses span { color: #4a5568; }
@@ -81,40 +84,38 @@
     </div>
 
     <h2>Expertise</h2>
-    <div class="group">
-      <h3>ServiceNow</h3>
-      <ul class="list"><li>Service Portal</li><li>AngularJS widgets &amp; directives</li><li>Service Catalog</li><li>CSM &amp; ITSM</li><li>Script Includes &amp; Glide API</li><li>Business Rules &amp; Client Scripts</li><li>Notifications &amp; email scripts</li><li>ACLs &amp; multi-tenant security</li><li>Diagram Builder &amp; Assessments</li><li>REST integrations &amp; dashboards</li><li>SCSS theming &amp; accessibility</li></ul>
-    </div>
-    <div class="group">
-      <h3>Web development</h3>
-      <ul class="list cols"><li>JavaScript</li><li>TypeScript</li><li>AngularJS</li><li>React</li><li>Next.js</li><li>Node.js</li><li>HTML5 / CSS3</li><li>SASS</li><li>Tailwind CSS</li><li>Bootstrap</li><li>jQuery</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>REST APIs</li><li>Git</li></ul>
-    </div>
+    <div class="group"><h3>CSM</h3><p class="inline"><span class="item">Cases &amp; major issues ·</span> <span class="item">Accounts ·</span> <span class="item">Entitlements &amp; SLAs ·</span> <span class="item">Outages ·</span> <span class="item">Knowledge ·</span> <span class="item">Omnichannel &amp; AWA ·</span> <span class="item">Playbooks ·</span> <span class="item">Decision trees ·</span> <span class="item">CSAT / NPS</span></p></div>
+    <div class="group"><h3>ITSM</h3><p class="inline"><span class="item">Incident ·</span> <span class="item">Problem ·</span> <span class="item">Change &amp; CAB ·</span> <span class="item">Request &amp; Service Catalog ·</span> <span class="item">Record producers ·</span> <span class="item">SLAs ·</span> <span class="item">CMDB &amp; assets ·</span> <span class="item">Knowledge ·</span> <span class="item">On-call ·</span> <span class="item">Virtual Agent ·</span> <span class="item">Performance Analytics ·</span> <span class="item">Employee Center</span></p></div>
+    <div class="group"><h3>SPM</h3><p class="inline"><span class="item">Demand ·</span> <span class="item">Project portfolio (PPM) ·</span> <span class="item">Time cards</span></p></div>
+    <div class="group"><h3>Platform &amp; scripting</h3><p class="inline"><span class="item">Script Includes ·</span> <span class="item">Business Rules ·</span> <span class="item">Client Scripts ·</span> <span class="item">UI Policies ·</span> <span class="item">ACLs ·</span> <span class="item">Glide API ·</span> <span class="item">REST</span></p></div>
+    <div class="group"><h3>Service Portal &amp; UI</h3><p class="inline"><span class="item">Widgets ·</span> <span class="item">AngularJS directives ·</span> <span class="item">SCSS theming ·</span> <span class="item">Accessibility ·</span> <span class="item">Highcharts</span></p></div>
+    <div class="group"><h3>Web development</h3><p class="inline"><span class="item">JavaScript ·</span> <span class="item">TypeScript ·</span> <span class="item">AngularJS ·</span> <span class="item">React ·</span> <span class="item">Next.js ·</span> <span class="item">Node.js ·</span> <span class="item">HTML5 / CSS3 ·</span> <span class="item">SASS ·</span> <span class="item">Tailwind CSS ·</span> <span class="item">Bootstrap ·</span> <span class="item">jQuery ·</span> <span class="item">PostgreSQL ·</span> <span class="item">MySQL ·</span> <span class="item">MongoDB ·</span> <span class="item">Git</span></p></div>
 
     <h2>Languages</h2>
-    <ul class="list lang"><li>Serbian <span>· Native</span></li><li>English <span>· Professional working</span></li><li>Spanish</li></ul>
+    <p class="inline"><span class="item">Serbian (native) ·</span> <span class="item">English (professional) ·</span> <span class="item">Spanish</span></p>
   </aside>
 
   <main class="main">
     <h1 class="name"><b>Jovan</b> <span>Raosavljevic</span></h1>
     <p class="title">ServiceNow Developer</p>
-    <p class="summary">ServiceNow developer with 4+ years building B2B customer-service portals on CSM and ITSM for managed IT, telecoms and cloud providers. I design and build Service Portal widgets and reusable AngularJS directives, Service Catalog experiences, integrations and live dashboards, with a focus on accessible, multi-tenant and maintainable solutions. Background in full-stack web development with React, Next.js and Node.js.</p>
+    <p class="summary">ServiceNow developer with 4+ years building B2B customer-service portals across CSM, ITSM and SPM (cases, incidents, problems, changes, requests, demands, projects and time cards) for managed IT, telecoms and cloud providers. I build Service Portal widgets and reusable AngularJS directives, server- and client-side scripts, integrations and live dashboards, with a focus on accessible, multi-tenant and maintainable solutions. Background in full-stack web development with React, Next.js and Node.js.</p>
 
     <h2>Experience</h2>
     <ol class="timeline">
       <li class="job">
         <div class="meta"><span class="period">Oct 2022 – Present</span><span class="company">POPX UK</span></div>
         <h3>ServiceNow Developer</h3>
-        <ul><li>Lead end-to-end development of client portals on Service Portal, contributing to the shared component library behind 10+ portals.</li><li>Build custom widgets and reusable AngularJS directives (validated form controls, tabs, filters, pagination, attachments) backed by Script Includes and the Glide API.</li><li>Deliver Service Catalog experiences: record producers, multi-step catalog items and order guides, variables, catalog UI policies and client scripts.</li><li>Integrate portals with CRM, finance, payment, messaging and monitoring platforms (Salesforce, Stripe, Twilio, Slack), with live Highcharts dashboards for invoices, SD-WAN, firewall, backup and disaster recovery.</li><li>Implement multi-tenant data separation for B2B accounts: company masquerading, encoded-query row-level security, GlideRecordSecure and ACLs.</li><li>Build guided-triage decision trees with Diagram Builder, CSAT and NPS surveys with Assessments, and email notifications.</li><li>Built a timesheet calendar app on Service Portal with a week view, copy-week and an AngularJS service layer.</li><li>Own UI and accessibility: ARIA roles and labels, keyboard support, per-client SCSS theming and translations with getMessage.</li></ul>
+        <ul><li><strong>Service Portal:</strong> Lead end-to-end development of client portals, contributing to the shared component library behind 10+ portals: custom widgets and reusable AngularJS directives (validated form controls, tabs, filters, pagination, attachments).</li><li><strong>CSM:</strong> Case and major issue management, accounts and contacts, entitlements and SLAs, outage notifications, knowledge and community, omnichannel with AWA and playbooks; decision trees (Diagram Builder) and CSAT/NPS surveys.</li><li><strong>ITSM:</strong> Incident, problem and change management (CAB, standard change proposals), request management and the Service Catalog (record producers, order guides), SLAs, CMDB, Virtual Agent and Performance Analytics.</li><li><strong>SPM:</strong> Demand management, project portfolio management and time card management, including a custom Service Portal timesheet calendar with a week view, copy-week and an AngularJS service layer.</li><li><strong>Scripting &amp; security:</strong> Script Includes, Business Rules, Client Scripts, UI Policies and GlideRecord/GlideAggregate queries; ACLs, company masquerading, encoded-query row-level security and GlideRecordSecure for multi-tenant data.</li><li><strong>Integrations:</strong> Salesforce, Stripe, Twilio, Slack and monitoring platforms, with live Highcharts dashboards for invoices, SD-WAN, firewall, backup and disaster recovery.</li><li><strong>UI &amp; accessibility:</strong> ARIA roles and labels, keyboard support, per-client SCSS theming, translations with getMessage, and email notifications.</li></ul>
       </li>
       <li class="job">
         <div class="meta"><span class="period">2020 – 2022</span><span class="company">Freelance · Novi Sad, Serbia</span></div>
         <h3>Web Developer</h3>
-        <ul><li>Designed and built responsive websites and web apps with React, Next.js and Node.js, including REST endpoints and user authentication.</li><li>Maintained and fixed existing client sites, including platform migrations with DNS and MX record changes.</li><li>Worked directly with clients from different industries to turn requirements into working products.</li></ul>
+        <ul><li>Designed and built responsive websites and web apps with React, Next.js and Node.js, including REST endpoints and user authentication.</li><li>Maintained and fixed existing client sites, including platform migrations with DNS and MX record changes.</li></ul>
       </li>
       <li class="job">
         <div class="meta"><span class="period">2015 – 2019</span><span class="company">Royal Caribbean International · USA</span></div>
         <h3>Executive, Sports Team</h3>
-        <ul><li>Organised leisure and sports activities for onboard guests.</li><li>Handled high-pressure situations, including medical emergencies and water incidents, together with other departments.</li><li>Awarded “Employee of the Month” for consistently going above and beyond for guests.</li></ul>
+        <ul><li>Organised leisure and sports activities for onboard guests, and handled high-pressure situations such as medical emergencies.</li><li>Awarded “Employee of the Month” for consistently going above and beyond for guests.</li></ul>
       </li>
     </ol>
 

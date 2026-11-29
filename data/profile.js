@@ -18,7 +18,7 @@ export const snYears = `${yearsSince(SERVICENOW_START)}+`;
 export const site = {
   url: "https://jovanportfolio.netlify.app",
   title: "Jovan Raosavljevic | ServiceNow Developer",
-  description: `ServiceNow developer with ${snYears} years building customer-service portals, Service Catalog experiences and integrations on the ServiceNow platform. Based in Novi Sad, Serbia.`,
+  description: `ServiceNow developer with ${snYears} years building customer-service portals across CSM, ITSM and SPM, Service Catalog experiences and integrations on the ServiceNow platform. Based in Novi Sad, Serbia.`,
   image: "/assets/personal.jpg",
 };
 
@@ -52,16 +52,40 @@ export const experience = [
     company: "POPX UK",
     role: "ServiceNow Developer",
     summary:
-      "Building B2B customer-service portals on ServiceNow (CSM & ITSM) for managed IT, telecoms and cloud providers.",
+      "Building B2B customer-service portals on ServiceNow (CSM, ITSM & SPM) for managed IT, telecoms and cloud providers.",
     highlights: [
-      "Lead end-to-end development of client portals on Service Portal, contributing to the shared component library behind 10+ portals.",
-      "Build custom widgets and reusable AngularJS directives (validated form controls, tabs, filters, pagination, attachments) backed by Script Includes and the Glide API.",
-      "Deliver Service Catalog experiences: record producers, multi-step catalog items and order guides, variables, catalog UI policies and client scripts.",
-      "Integrate portals with CRM, finance, payment, messaging and monitoring platforms (Salesforce, Stripe, Twilio, Slack), with live Highcharts dashboards for invoices, SD-WAN, firewall, backup and disaster recovery.",
-      "Implement multi-tenant data separation for B2B accounts: company masquerading, encoded-query row-level security, GlideRecordSecure and ACLs.",
-      "Build guided-triage decision trees with Diagram Builder, CSAT and NPS surveys with Assessments, and email notifications.",
-      "Built a timesheet calendar app on Service Portal with a week view, copy-week and an AngularJS service layer.",
-      "Own UI and accessibility: ARIA roles and labels, keyboard support, per-client SCSS theming and translations with getMessage.",
+      {
+        label: "Service Portal",
+        text: "Lead end-to-end development of client portals, contributing to the shared component library behind 10+ portals: custom widgets and reusable AngularJS directives (validated form controls, tabs, filters, pagination, attachments).",
+      },
+      {
+        label: "CSM",
+        cvText:
+          "Case and major issue management, accounts and contacts, entitlements and SLAs, outage notifications, knowledge and community, omnichannel with AWA and playbooks; decision trees (Diagram Builder) and CSAT/NPS surveys.",
+        text: "Case and major issue management, accounts, contacts and account teams, install base, entitlements, contracts and SLAs, outage notifications, knowledge and community, appointments, omnichannel with AWA, playbooks and the CSM Workspace; decision trees (Diagram Builder) and CSAT/NPS surveys.",
+      },
+      {
+        label: "ITSM",
+        cvText:
+          "Incident, problem and change management (CAB, standard change proposals), request management and the Service Catalog (record producers, order guides), SLAs, CMDB, Virtual Agent and Performance Analytics.",
+        text: "Incident, problem and change management (CAB, change calendar, standard change proposals), request management and the Service Catalog (record producers, order guides, variable sets), SLAs, CMDB, assets, knowledge, on-call scheduling, Virtual Agent and Performance Analytics.",
+      },
+      {
+        label: "SPM",
+        text: "Demand management, project portfolio management and time card management, including a custom Service Portal timesheet calendar with a week view, copy-week and an AngularJS service layer.",
+      },
+      {
+        label: "Scripting & security",
+        text: "Script Includes, Business Rules, Client Scripts, UI Policies and GlideRecord/GlideAggregate queries; ACLs, company masquerading, encoded-query row-level security and GlideRecordSecure for multi-tenant data.",
+      },
+      {
+        label: "Integrations",
+        text: "Salesforce, Stripe, Twilio, Slack and monitoring platforms, with live Highcharts dashboards for invoices, SD-WAN, firewall, backup and disaster recovery.",
+      },
+      {
+        label: "UI & accessibility",
+        text: "ARIA roles and labels, keyboard support, per-client SCSS theming, translations with getMessage, and email notifications.",
+      },
     ],
   },
   {
@@ -70,6 +94,10 @@ export const experience = [
     location: "Novi Sad, Serbia",
     role: "Web Developer",
     summary: "Websites and web apps for small businesses, on demand.",
+    cvHighlights: [
+      "Designed and built responsive websites and web apps with React, Next.js and Node.js, including REST endpoints and user authentication.",
+      "Maintained and fixed existing client sites, including platform migrations with DNS and MX record changes.",
+    ],
     highlights: [
       "Designed and built responsive websites and web apps with React, Next.js and Node.js, including REST endpoints and user authentication.",
       "Maintained and fixed existing client sites, including platform migrations with DNS and MX record changes.",
@@ -82,6 +110,10 @@ export const experience = [
     location: "USA",
     role: "Executive, Sports Team",
     summary: "Guest activities on board, as a member of the sports team.",
+    cvHighlights: [
+      "Organised leisure and sports activities for onboard guests, and handled high-pressure situations such as medical emergencies.",
+      "Awarded “Employee of the Month” for consistently going above and beyond for guests.",
+    ],
     highlights: [
       "Organised leisure and sports activities for onboard guests.",
       "Handled high-pressure situations, including medical emergencies and water incidents, together with other departments.",
@@ -95,22 +127,116 @@ export const education = [
   { year: 2019, title: "Basics of Java Programming", school: "FTN Informatika, Novi Sad" },
 ];
 
-export const servicenowSkills = [
-  "Service Portal",
-  "AngularJS widgets & directives",
-  "Service Catalog",
-  "CSM & ITSM",
-  "Script Includes & Glide API",
-  "Business Rules & Client Scripts",
-  "UI Policies & UI Actions",
-  "Notifications & email scripts",
-  "ACLs & multi-tenant security",
-  "Diagram Builder decision trees",
-  "Assessments (CSAT / NPS)",
-  "REST integrations",
-  "SCSS theming",
-  "Accessibility (ARIA)",
+/**
+ * ServiceNow skills grouped by module. `short` and `cvItems` are the condensed heading and list used on the
+ * one-page CV; the site shows `title` and `items`.
+ */
+export const servicenowSkillGroups = [
+  {
+    title: "Customer Service Management (CSM)",
+    short: "CSM",
+    items: [
+      "Case management",
+      "Major issue management",
+      "Accounts, contacts & account teams",
+      "Install base, entitlements & contracts",
+      "Customer SLAs",
+      "Outage notifications & service status",
+      "Customer Service Portal",
+      "Knowledge base & community",
+      "Appointment booking",
+      "Omnichannel & AWA",
+      "Playbooks",
+      "CSM Configurable Workspace",
+      "Proactive Customer Service Operations",
+      "Decision trees (Diagram Builder)",
+      "CSAT / NPS surveys",
+    ],
+    cvItems: [
+      "Cases & major issues",
+      "Accounts",
+      "Entitlements & SLAs",
+      "Outages",
+      "Knowledge",
+      "Omnichannel & AWA",
+      "Playbooks",
+      "Decision trees",
+      "CSAT / NPS",
+    ],
+  },
+  {
+    title: "IT Service Management (ITSM)",
+    short: "ITSM",
+    items: [
+      "Incident & major incident management",
+      "Problem management",
+      "Change management (CAB, change calendar)",
+      "Standard changes & proposals",
+      "Request management & Service Catalog",
+      "Record producers",
+      "Order guides & variable sets",
+      "Service Level Management",
+      "CMDB",
+      "Asset management",
+      "Knowledge management",
+      "On-call scheduling",
+      "Virtual Agent",
+      "Performance Analytics",
+      "Service Operations Workspace",
+      "Employee Center",
+    ],
+    cvItems: [
+      "Incident",
+      "Problem",
+      "Change & CAB",
+      "Request & Service Catalog",
+      "Record producers",
+      "SLAs",
+      "CMDB & assets",
+      "Knowledge",
+      "On-call",
+      "Virtual Agent",
+      "Performance Analytics",
+      "Employee Center",
+    ],
+  },
+  {
+    title: "Strategic Portfolio Management (SPM)",
+    short: "SPM",
+    items: ["Demand management", "Project portfolio management", "Time card management"],
+    cvItems: ["Demand", "Project portfolio (PPM)", "Time cards"],
+  },
+  {
+    title: "Platform & scripting",
+    short: "Platform & scripting",
+    items: [
+      "Script Includes",
+      "Business Rules",
+      "Client Scripts",
+      "UI Policies & UI Actions",
+      "ACLs",
+      "GlideRecord / GlideAggregate",
+      "Company masquerading",
+      "Notifications & email scripts",
+      "REST integrations",
+    ],
+    cvItems: ["Script Includes", "Business Rules", "Client Scripts", "UI Policies", "ACLs", "Glide API", "REST"],
+  },
+  {
+    title: "Service Portal & UI",
+    short: "Service Portal & UI",
+    items: [
+      "Service Portal",
+      "AngularJS widgets & directives",
+      "SCSS theming",
+      "Accessibility (ARIA)",
+      "Highcharts dashboards",
+    ],
+    cvItems: ["Widgets", "AngularJS directives", "SCSS theming", "Accessibility", "Highcharts"],
+  },
 ];
+
+export const servicenowSkills = servicenowSkillGroups.flatMap((group) => group.items);
 
 /** Icon tiles in the Skills section. `icon` is a file in /public/assets/skills. */
 export const techSkills = [
@@ -139,19 +265,21 @@ export const projects = [
     slug: "servicenow-portal",
     category: "ServiceNow",
     title: "Multi-tenant Customer Portals",
-    subtitle: "ServiceNow Service Portal · CSM & ITSM",
+    subtitle: "ServiceNow Service Portal · CSM, ITSM & SPM",
     image: "/assets/projects/sn-portal.svg",
     illustrative: true,
     summary:
       "Self-service portals for the B2B customers of managed IT, telecoms and cloud providers, built on a shared component library behind 10+ portals.",
     overview:
-      "Each client gets its own branded portal, but all of them are built from one shared library of widgets, directives and server-side utilities, so a fix or feature built once reaches every portal. Customers use the portals to raise and track cases and incidents, order services, follow changes and orders, and find answers in the knowledge base.",
+      "Each client gets its own branded portal, but all of them are built from one shared library of widgets, directives and server-side utilities, so a fix or feature built once reaches every portal. Customers use the portals to raise and track cases, incidents and demands, order services, follow changes and orders, and find answers in the knowledge base.",
     highlights: [
       "Custom Service Portal widgets and reusable AngularJS directives (form controls with ngModel validation, tabs, filters, pagination, attachment manager) shared across portals.",
-      "Case and ticket journeys for CSM and ITSM: raise, update, escalate and resolve, with order tracking and a change calendar.",
+      "CSM: case and major issue management for B2B customers, accounts and contacts, entitlements and SLAs, outage notifications and service status, knowledge and community, appointments, guided-triage decision trees built with Diagram Builder, and CSAT and NPS surveys.",
+      "ITSM: incident, problem and change management (CAB, change calendar, standard change proposals), request management, CMDB and asset views.",
+      "SPM: demand management, project portfolio views and time cards.",
+      "Server- and client-side scripting: Script Includes, Business Rules, Client Scripts and UI Policies.",
       "Service Catalog: record producers, multi-step catalog items and order guides, variables, catalog UI policies and client scripts.",
-      "Multi-tenant data separation: company masquerading for account admins, encoded-query row-level security, GlideRecordSecure and ACLs.",
-      "Guided-triage decision trees built with Diagram Builder, plus CSAT and NPS surveys and dashboards with Assessments.",
+      "Multi-tenant data separation: ACLs, company masquerading for account admins, encoded-query row-level security and GlideRecordSecure.",
       "Per-client SCSS theming, accessible markup (ARIA roles and labels, keyboard support, screen-reader text) and translations with getMessage.",
       "Email notifications and email scripts for registration, reminders and ticket updates.",
     ],
@@ -190,12 +318,12 @@ export const projects = [
     slug: "servicenow-timesheet",
     category: "ServiceNow",
     title: "Timesheet Calendar App",
-    subtitle: "ServiceNow Service Portal · AngularJS",
+    subtitle: "ServiceNow SPM · Time Card Management · AngularJS",
     image: "/assets/projects/sn-timesheet.svg",
     illustrative: true,
     summary: "A week-view time-tracking app on Service Portal that replaces the classic time card form.",
     overview:
-      "Logging time in the standard time card form means one record per task per week and a lot of clicking. This Service Portal app shows the whole week as a calendar grid, so people can enter hours inline, copy last week's tasks and submit in a few clicks.",
+      "Logging time in the standard Time Card Management (SPM) form means one record per task per week and a lot of clicking. This Service Portal app shows the whole week as a calendar grid, so people can enter hours inline, copy last week's tasks and submit in a few clicks.",
     highlights: [
       "Week-view calendar widget with inline hour entry per task and day, plus daily and weekly totals.",
       "Copy-week modal that reuses the previous week's tasks in one step.",

@@ -1,5 +1,6 @@
 import { HiOutlineAcademicCap, HiOutlineBadgeCheck } from "react-icons/hi";
 import { education, experience, profile } from "../data/profile";
+import Highlight, { highlightKey } from "./Highlight";
 
 export default function Experience() {
   return (
@@ -29,8 +30,8 @@ export default function Experience() {
                 <p className="mt-3">{job.summary}</p>
                 <ul className="mt-3 list-disc space-y-2 pl-5 marker:text-brand dark:marker:text-brand-2">
                   {job.highlights.map((item) => (
-                    <li key={item} className="text-gray-600 dark:text-gray-300">
-                      {item}
+                    <li key={highlightKey(item)} className="text-gray-600 dark:text-gray-300">
+                      <Highlight item={item} />
                     </li>
                   ))}
                 </ul>

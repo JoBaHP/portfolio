@@ -2,7 +2,8 @@ import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { AiOutlineMail } from "react-icons/ai";
 import { HiOutlineDocumentDownload } from "react-icons/hi";
 import Seo from "../components/Seo";
-import { education, experience, profile, servicenowSkills, snYears } from "../data/profile";
+import { education, experience, profile, servicenowSkillGroups, snYears } from "../data/profile";
+import Highlight, { highlightKey } from "../components/Highlight";
 
 const WEB_SKILLS = [
   "JavaScript",
@@ -82,8 +83,9 @@ export default function Resume() {
 
         <p className="mt-10 text-lg leading-relaxed">
           ServiceNow developer with {snYears} years building B2B customer-service portals on CSM and ITSM for managed
-          IT, telecoms and cloud providers. I build Service Portal widgets and reusable AngularJS directives, Service
-          Catalog experiences, integrations and live dashboards, with a focus on accessible, multi-tenant and
+          IT, telecoms and cloud providers, across CSM, ITSM and SPM: cases, incidents, problems, changes, requests,
+          demands, projects and time cards. I build Service Portal widgets and reusable AngularJS directives, server-
+          and client-side scripts, integrations and live dashboards, with a focus on accessible, multi-tenant and
           maintainable solutions. Background in full-stack web development with React, Next.js and Node.js.
         </p>
 
@@ -99,8 +101,8 @@ export default function Resume() {
                 </div>
                 <ul className="mt-3 list-disc space-y-2 pl-5 marker:text-brand dark:marker:text-brand-2">
                   {job.highlights.map((item) => (
-                    <li key={item} className="text-gray-600 dark:text-gray-300">
-                      {item}
+                    <li key={highlightKey(item)} className="text-gray-600 dark:text-gray-300">
+                      <Highlight item={item} />
                     </li>
                   ))}
                 </ul>
@@ -110,14 +112,18 @@ export default function Resume() {
         </Section>
 
         <Section title="Skills">
-          <h3 className="text-lg">ServiceNow</h3>
-          <ul className="mt-3 flex flex-wrap gap-2">
-            {servicenowSkills.map((s) => (
-              <li key={s} className="chip">
-                {s}
-              </li>
-            ))}
-          </ul>
+          {servicenowSkillGroups.map((group, i) => (
+            <div key={group.title} className={i ? "mt-6" : ""}>
+              <h3 className="text-lg">{group.title}</h3>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {group.items.map((s) => (
+                  <li key={s} className="chip">
+                    {s}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
           <h3 className="mt-6 text-lg">Web development</h3>
           <ul className="mt-3 flex flex-wrap gap-2">
             {WEB_SKILLS.map((s) => (
