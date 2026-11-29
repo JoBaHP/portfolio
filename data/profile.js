@@ -271,16 +271,16 @@ export const servicenowSkills = servicenowSkillGroups.flatMap(
 export const techSkills = [
   { name: "ServiceNow", icon: "servicenow.svg" },
   { name: "AngularJS", icon: "angularjs.svg" },
-  { name: "JavaScript", icon: "javascript.png" },
+  { name: "JavaScript", icon: "javascript.webp" },
   { name: "TypeScript", icon: "typescript.svg" },
-  { name: "React", icon: "react.png" },
-  { name: "Next.js", icon: "nextjs.png" },
-  { name: "Node.js", icon: "node.png" },
-  { name: "HTML & CSS", icon: "html.png" },
-  { name: "Tailwind CSS", icon: "tailwind.png" },
+  { name: "React", icon: "react.webp" },
+  { name: "Next.js", icon: "nextjs.webp" },
+  { name: "Node.js", icon: "node.webp" },
+  { name: "HTML & CSS", icon: "html.webp" },
+  { name: "Tailwind CSS", icon: "tailwind.webp" },
   { name: "PostgreSQL", icon: "postgresql.svg" },
-  { name: "MongoDB", icon: "mongo.png" },
-  { name: "Git & GitHub", icon: "github1.png" },
+  { name: "MongoDB", icon: "mongo.webp" },
+  { name: "Git & GitHub", icon: "github1.webp" },
 ];
 
 export const projectCategories = ["All", "ServiceNow", "Web"];
@@ -288,6 +288,7 @@ export const projectCategories = ["All", "ServiceNow", "Web"];
 /**
  * Projects. `slug` doubles as the URL (e.g. /servicenow-portal), so keep existing slugs stable.
  * `illustrative: true` marks mock-up images for client work that can't be shown.
+ * `image` is the WebP shown on the site; `ogImage` is a JPG for link previews (not every crawler reads WebP).
  */
 export const projects = [
   {
@@ -413,7 +414,8 @@ export const projects = [
     category: "Web",
     title: "Next.js E-commerce Store",
     subtitle: "Next.js · TypeScript · Prisma · Stripe",
-    image: "/assets/projects/ecommerce.jpg",
+    image: "/assets/projects/ecommerce.webp",
+    ogImage: "/assets/projects/ecommerce.jpg",
     summary:
       "An online store with product catalogue, cart, checkout with Stripe and PayPal, and an admin dashboard.",
     overview:
@@ -442,7 +444,8 @@ export const projects = [
     category: "Web",
     title: "Livorno Restaurant",
     subtitle: "React · Firebase · Google Maps",
-    image: "/assets/projects/livorno-restaurant.jpg",
+    image: "/assets/projects/livorno-restaurant.webp",
+    ogImage: "/assets/projects/livorno-restaurant.jpg",
     summary:
       "Website for a pizzeria in Novi Sad with online ordering and payments.",
     overview:
@@ -469,7 +472,8 @@ export const projects = [
     category: "Web",
     title: "Crypto App",
     subtitle: "React · Redux Toolkit · Firebase",
-    image: "/assets/projects/crypto.jpg",
+    image: "/assets/projects/crypto.webp",
+    ogImage: "/assets/projects/crypto.jpg",
     summary:
       "Cryptocurrency prices and news, with accounts and personal watch lists.",
     overview:
@@ -495,7 +499,8 @@ export const projects = [
     category: "Web",
     title: "Agency Website",
     subtitle: "React · SASS",
-    image: "/assets/projects/agency.jpg",
+    image: "/assets/projects/agency.webp",
+    ogImage: "/assets/projects/agency.jpg",
     summary:
       "Marketing website for a digital agency, with a theme switcher and contact form.",
     overview:
@@ -514,7 +519,8 @@ export const projects = [
     category: "Web",
     title: "Personal Blog",
     subtitle: "Next.js · GraphQL CMS · Tailwind",
-    image: "/assets/projects/blogmart.jpg",
+    image: "/assets/projects/blogmart.webp",
+    ogImage: "/assets/projects/blogmart.jpg",
     summary: "A responsive blog powered by a headless GraphQL CMS.",
     overview:
       "A Next.js blog styled with Tailwind CSS that pulls posts from a headless GraphQL CMS (GraphCMS, now Hygraph). It includes categories, comments, a newsletter sign-up and lazy-loaded images.",

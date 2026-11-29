@@ -2,7 +2,7 @@
 
 Personal portfolio and CV of a ServiceNow developer. Live at **https://jovanportfolio.netlify.app/**.
 
-Built with Next.js 16 (Pages Router, static export), React 19, Tailwind CSS 4, next-themes and Framer Motion.
+Built with Next.js 16 (Pages Router, static export), React 19, Tailwind CSS 4 and next-themes. Images are WebP (converted once with sharp).
 
 ## Getting started
 

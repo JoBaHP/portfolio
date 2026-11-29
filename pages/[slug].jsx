@@ -25,12 +25,12 @@ export function getStaticProps({ params }) {
 }
 
 export default function ProjectPage({ project, prev, next }) {
-  const { slug, title, subtitle, summary, overview, highlights, tech, image, illustrative, demo, code, category } =
+  const { slug, title, subtitle, summary, overview, highlights, tech, image, ogImage, illustrative, demo, code, category } =
     project;
 
   return (
     <>
-      <Seo title={title} description={summary} path={`/${slug}`} image={illustrative ? undefined : image} />
+      <Seo title={title} description={summary} path={`/${slug}`} image={ogImage} />
 
       <article className="mx-auto w-full max-w-310 px-4 pt-32 pb-16">
         <Link

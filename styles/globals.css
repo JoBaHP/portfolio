@@ -78,7 +78,7 @@
   }
 
   .eyebrow {
-    @apply text-lg font-semibold tracking-widest text-brand uppercase sm:text-xl;
+    @apply text-lg font-semibold tracking-widest text-brand uppercase sm:text-xl dark:text-brand-2;
   }
 
   .card {
@@ -114,17 +114,27 @@
   }
 }
 
-@utility animate-fade-in-up {
-  animation: fade-in-up 0.9s ease-out both;
+/* Hero entrance. Opacity never starts at 0, so the hero text still counts as painted on the first frame
+   and the animation doesn't delay Largest Contentful Paint. */
+@utility animate-rise {
+  animation: rise 0.7s ease-out;
 }
 
-@keyframes fade-in-up {
+@keyframes rise {
+  from {
+    opacity: 0.2;
+    transform: translateY(16px);
+  }
+}
+
+/* Page entrance after client-side navigation (see pages/_app.js). A pure fade: moving <main> would throw off
+   the scroll position when the router jumps to a #section on the new page. */
+@utility animate-page-in {
+  animation: page-in 0.3s ease-out;
+}
+
+@keyframes page-in {
   from {
     opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
   }
 }

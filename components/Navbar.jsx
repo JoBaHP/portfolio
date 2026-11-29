@@ -63,11 +63,16 @@ export default function Navbar() {
           Skip to content
         </a>
         <nav aria-label="Main" className="mx-auto flex h-full max-w-350 items-center justify-between px-4">
-          <Link href="/" className="flex items-center gap-3" aria-label="Jovan Raosavljevic, home">
-            <span className="grid size-10 place-items-center rounded-xl bg-linear-to-br from-brand to-brand-2 text-sm font-extrabold text-white shadow-md shadow-brand/30">
+          {/* The name is the link text at every width (visually hidden on phones), so the accessible name always
+              matches what's shown; the monogram is decorative. */}
+          <Link href="/" className="flex items-center gap-3">
+            <span
+              aria-hidden="true"
+              className="grid size-10 place-items-center rounded-xl bg-linear-to-br from-brand to-brand-2 text-sm font-extrabold text-white shadow-md shadow-brand/30"
+            >
               JR
             </span>
-            <span className="hidden font-bold tracking-wide text-gray-800 sm:inline dark:text-gray-100">
+            <span className="sr-only font-bold tracking-wide text-gray-800 sm:not-sr-only dark:text-gray-100">
               Jovan Raosavljevic
             </span>
           </Link>

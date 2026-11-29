@@ -2,7 +2,7 @@ import { Head, Html, Main, NextScript } from "next/document";
 
 export default function Document() {
   return (
-    <Html lang="en" suppressHydrationWarning>
+    <Html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <Head>
         <meta name="author" content="Jovan Raosavljevic" />
         <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ecf0f3" />

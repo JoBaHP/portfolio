@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { profile, snYears } from "../data/profile";
 
@@ -44,12 +43,18 @@ export default function About() {
         </Link>
       </div>
       <div className="card mx-auto max-w-sm p-4 transition duration-300 hover:scale-[1.03]">
-        <Image
-          src="/assets/portrait.jpg"
+        {/* Plain <img>: next/image can't emit a srcset while images.unoptimized is on (needed for the static export). */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/assets/portrait.webp"
+          srcSet="/assets/portrait-640.webp 640w, /assets/portrait.webp 800w"
+          sizes="(min-width: 1280px) 340px, (min-width: 768px) 26vw, (min-width: 416px) 352px, calc(100vw - 64px)"
           alt="Portrait of Jovan Raosavljevic"
           className="h-auto w-full rounded-xl"
           width={600}
           height={800}
+          loading="lazy"
+          decoding="async"
         />
       </div>
     </section>

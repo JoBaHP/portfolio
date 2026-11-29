@@ -61,7 +61,7 @@ export default function Contact() {
           <div className="relative aspect-video w-full overflow-hidden rounded-xl">
             <Image
               className="object-cover transition duration-300 hover:scale-105"
-              src="/assets/contact.jpg"
+              src="/assets/contact.webp"
               alt=""
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"
