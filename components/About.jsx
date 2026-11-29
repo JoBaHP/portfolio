@@ -45,11 +45,11 @@ export default function About() {
       </div>
       <div className="card mx-auto max-w-sm p-4 transition duration-300 hover:scale-[1.03]">
         <Image
-          src="/assets/personal.jpg"
+          src="/assets/portrait.jpg"
           alt="Portrait of Jovan Raosavljevic"
-          className="rounded-xl"
-          width={400}
-          height={400}
+          className="h-auto w-full rounded-xl"
+          width={600}
+          height={800}
         />
       </div>
     </section>

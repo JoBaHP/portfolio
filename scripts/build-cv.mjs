@@ -88,7 +88,7 @@ const html = `<!doctype html>
 
   /* Sidebar */
   .side { background: linear-gradient(90deg, #5fdbe6 0%, #2e9fd8 45%, #0b4fb3 100%); color: #fff; padding: 11mm 8mm 8mm 9mm; }
-  .photo { width: 50mm; height: 47mm; object-fit: cover; object-position: 50% 18%; display: block; margin: 0 auto 6mm 1mm; }
+  .photo { width: 50mm; height: 47mm; object-fit: cover; object-position: 50% 22%; display: block; margin: 0 auto 6mm 1mm; }
   .contact { list-style: none; display: grid; gap: 1.7mm; }
   .contact li { display: flex; align-items: center; gap: 3mm; font-size: 8pt; font-weight: 300; word-break: break-all; }
   .contact .ic { flex: none; width: 5.2mm; height: 5.2mm; border-radius: 1mm; background: #fff; display: grid; place-items: center; }
@@ -133,7 +133,7 @@ const html = `<!doctype html>
 <body>
 <div class="page">
   <aside class="side">
-    <img class="photo" src="../public/assets/personal.jpg" alt="${esc(profile.name)}">
+    <img class="photo" src="../public/assets/portrait.jpg" alt="${esc(profile.name)}">
     <ul class="contact">
       ${contacts
         .map(

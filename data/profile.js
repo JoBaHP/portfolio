@@ -8,7 +8,8 @@ export function yearsSince(isoDate, now = new Date()) {
   const start = new Date(isoDate);
   let years = now.getFullYear() - start.getFullYear();
   const beforeAnniversary =
-    now.getMonth() < start.getMonth() || (now.getMonth() === start.getMonth() && now.getDate() < start.getDate());
+    now.getMonth() < start.getMonth() ||
+    (now.getMonth() === start.getMonth() && now.getDate() < start.getDate());
   if (beforeAnniversary) years -= 1;
   return Math.max(years, 0);
 }
@@ -19,7 +20,7 @@ export const site = {
   url: "https://jovanportfolio.netlify.app",
   title: "Jovan Raosavljevic | ServiceNow Developer",
   description: `ServiceNow developer with ${snYears} years building customer-service portals across CSM, ITSM and SPM, Service Catalog experiences and integrations on the ServiceNow platform. Based in Novi Sad, Serbia.`,
-  image: "/assets/personal.jpg",
+  image: "/assets/portrait.jpg",
 };
 
 export const profile = {
@@ -42,7 +43,7 @@ export const profile = {
   languages: [
     { name: "Serbian", level: "Native" },
     { name: "English", level: "Professional working" },
-    { name: "Spanish" },
+    { name: "Spanish", level: "Intermediate" },
   ],
 };
 
@@ -123,8 +124,16 @@ export const experience = [
 ];
 
 export const education = [
-  { year: 2020, title: "Java Web Development", school: "FTN Informatika, Novi Sad" },
-  { year: 2019, title: "Basics of Java Programming", school: "FTN Informatika, Novi Sad" },
+  {
+    year: 2020,
+    title: "Java Web Development",
+    school: "FTN Informatika, Novi Sad",
+  },
+  {
+    year: 2019,
+    title: "Basics of Java Programming",
+    school: "FTN Informatika, Novi Sad",
+  },
 ];
 
 /**
@@ -203,7 +212,11 @@ export const servicenowSkillGroups = [
   {
     title: "Strategic Portfolio Management (SPM)",
     short: "SPM",
-    items: ["Demand management", "Project portfolio management", "Time card management"],
+    items: [
+      "Demand management",
+      "Project portfolio management",
+      "Time card management",
+    ],
     cvItems: ["Demand", "Project portfolio (PPM)", "Time cards"],
   },
   {
@@ -220,7 +233,15 @@ export const servicenowSkillGroups = [
       "Notifications & email scripts",
       "REST integrations",
     ],
-    cvItems: ["Script Includes", "Business Rules", "Client Scripts", "UI Policies", "ACLs", "Glide API", "REST"],
+    cvItems: [
+      "Script Includes",
+      "Business Rules",
+      "Client Scripts",
+      "UI Policies",
+      "ACLs",
+      "Glide API",
+      "REST",
+    ],
   },
   {
     title: "Service Portal & UI",
@@ -232,11 +253,19 @@ export const servicenowSkillGroups = [
       "Accessibility (ARIA)",
       "Highcharts dashboards",
     ],
-    cvItems: ["Widgets", "AngularJS directives", "SCSS theming", "Accessibility", "Highcharts"],
+    cvItems: [
+      "Widgets",
+      "AngularJS directives",
+      "SCSS theming",
+      "Accessibility",
+      "Highcharts",
+    ],
   },
 ];
 
-export const servicenowSkills = servicenowSkillGroups.flatMap((group) => group.items);
+export const servicenowSkills = servicenowSkillGroups.flatMap(
+  (group) => group.items,
+);
 
 /** Icon tiles in the Skills section. `icon` is a file in /public/assets/skills. */
 export const techSkills = [
@@ -312,7 +341,16 @@ export const projects = [
       "Live Highcharts dashboards for network, SD-WAN, firewall, backup and disaster-recovery monitoring.",
       "Messaging integrations with Twilio and Slack.",
     ],
-    tech: ["ServiceNow", "REST APIs", "Script Includes", "AngularJS", "Highcharts", "Salesforce", "Stripe", "Twilio"],
+    tech: [
+      "ServiceNow",
+      "REST APIs",
+      "Script Includes",
+      "AngularJS",
+      "Highcharts",
+      "Salesforce",
+      "Stripe",
+      "Twilio",
+    ],
   },
   {
     slug: "servicenow-timesheet",
@@ -321,7 +359,8 @@ export const projects = [
     subtitle: "ServiceNow SPM · Time Card Management · AngularJS",
     image: "/assets/projects/sn-timesheet.svg",
     illustrative: true,
-    summary: "A week-view time-tracking app on Service Portal that replaces the classic time card form.",
+    summary:
+      "A week-view time-tracking app on Service Portal that replaces the classic time card form.",
     overview:
       "Logging time in the standard Time Card Management (SPM) form means one record per task per week and a lot of clicking. This Service Portal app shows the whole week as a calendar grid, so people can enter hours inline, copy last week's tasks and submit in a few clicks.",
     highlights: [
@@ -330,7 +369,13 @@ export const projects = [
       "AngularJS service layer for client-side state, with server-side Script Include utilities that load and save time cards.",
       "Responsive SCSS layout with keyboard-friendly controls.",
     ],
-    tech: ["ServiceNow", "Service Portal", "AngularJS", "Script Includes", "SCSS"],
+    tech: [
+      "ServiceNow",
+      "Service Portal",
+      "AngularJS",
+      "Script Includes",
+      "SCSS",
+    ],
   },
   {
     slug: "community-portal",
@@ -351,7 +396,16 @@ export const projects = [
       "AI-assisted document processing with the Groq API, and email notifications with Nodemailer.",
       "shadcn/ui and Tailwind CSS interface with light and dark themes.",
     ],
-    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Auth.js", "Tailwind CSS", "shadcn/ui", "Groq API"],
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Auth.js",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Groq API",
+    ],
     code: "https://github.com/JoBaHP/stambena-zajednica",
   },
   {
@@ -360,7 +414,8 @@ export const projects = [
     title: "Next.js E-commerce Store",
     subtitle: "Next.js · TypeScript · Prisma · Stripe",
     image: "/assets/projects/ecommerce.jpg",
-    summary: "An online store with product catalogue, cart, checkout with Stripe and PayPal, and an admin dashboard.",
+    summary:
+      "An online store with product catalogue, cart, checkout with Stripe and PayPal, and an admin dashboard.",
     overview:
       "A full-stack e-commerce app built to practise a modern production stack end to end. Shoppers browse and search products by category, add them to the cart and pay with Stripe or PayPal. Admins manage products, orders and users from a protected dashboard.",
     highlights: [
@@ -369,7 +424,16 @@ export const projects = [
       "NextAuth sign-in with role-based admin access.",
       "Stripe and PayPal payments, with Zod validation on every form.",
     ],
-    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "NextAuth", "Stripe", "PayPal", "Zod"],
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "NextAuth",
+      "Stripe",
+      "PayPal",
+      "Zod",
+    ],
     demo: "https://ecommerce-orcin-zeta-73.vercel.app",
     code: "https://github.com/JoBaHP/nextjs-ecommerce",
   },
@@ -379,7 +443,8 @@ export const projects = [
     title: "Livorno Restaurant",
     subtitle: "React · Firebase · Google Maps",
     image: "/assets/projects/livorno-restaurant.jpg",
-    summary: "Website for a pizzeria in Novi Sad with online ordering and payments.",
+    summary:
+      "Website for a pizzeria in Novi Sad with online ordering and payments.",
     overview:
       "A React website for a real restaurant. Guests can browse the menu, order food online and pay, see opening hours and find the restaurant on an embedded Google Map. Ordering runs on the GloriaFood API.",
     highlights: [
@@ -388,7 +453,14 @@ export const projects = [
       "Google Maps API integration for the location.",
       "Firebase used during development.",
     ],
-    tech: ["React", "JavaScript", "CSS", "Firebase", "Google Maps API", "GloriaFood API"],
+    tech: [
+      "React",
+      "JavaScript",
+      "CSS",
+      "Firebase",
+      "Google Maps API",
+      "GloriaFood API",
+    ],
     demo: "https://pizzerialivorno.rs",
     code: "https://github.com/JoBaHP/react-livorno",
   },
@@ -398,7 +470,8 @@ export const projects = [
     title: "Crypto App",
     subtitle: "React · Redux Toolkit · Firebase",
     image: "/assets/projects/crypto.jpg",
-    summary: "Cryptocurrency prices and news, with accounts and personal watch lists.",
+    summary:
+      "Cryptocurrency prices and news, with accounts and personal watch lists.",
     overview:
       "A React app that shows live cryptocurrency prices, charts and news from RapidAPI. Users can create an account with their email and save coins to a personal watch list stored in Cloud Firestore.",
     highlights: [
@@ -406,7 +479,14 @@ export const projects = [
       "Firebase Authentication and Cloud Firestore for per-user watch lists.",
       "Client-side routing with React Router and an Ant Design UI.",
     ],
-    tech: ["React", "Redux Toolkit", "Firebase", "React Router", "Ant Design", "RapidAPI"],
+    tech: [
+      "React",
+      "Redux Toolkit",
+      "Firebase",
+      "React Router",
+      "Ant Design",
+      "RapidAPI",
+    ],
     demo: "https://cryptons-app.netlify.app/",
     code: "https://github.com/JoBaHP/crypto-app",
   },
@@ -416,7 +496,8 @@ export const projects = [
     title: "Agency Website",
     subtitle: "React · SASS",
     image: "/assets/projects/agency.jpg",
-    summary: "Marketing website for a digital agency, with a theme switcher and contact form.",
+    summary:
+      "Marketing website for a digital agency, with a theme switcher and contact form.",
     overview:
       "A React website for a digital marketing agency. Content is loaded from a JSON file, the contact form is fully controlled, and theme state is shared through React Context and custom hooks.",
     highlights: [
