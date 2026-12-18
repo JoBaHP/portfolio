@@ -8,18 +8,16 @@ export default function Header() {
     <section id="home" className="flex min-h-svh items-center pt-20 text-center">
       <div className="mx-auto w-full max-w-310 px-4">
         <p className="eyebrow animate-rise">
-          {profile.role} · {profile.location}
+          {profile.role} · Enterprise Applications & Integrations · {profile.location}
         </p>
         <h1 className="mt-4 animate-rise text-gray-700 dark:text-gray-200">
           Hi, I&apos;m <span className="text-brand dark:text-brand-2">{profile.firstName}</span>
         </h1>
         <p className="mt-4 animate-rise text-2xl font-bold text-gray-700 sm:text-3xl dark:text-gray-200">
-          I build customer portals on ServiceNow.
+          I build enterprise applications and integrations.
         </p>
         <p className="mx-auto mt-6 max-w-2xl animate-rise text-lg">
-          {snYears} years at {profile.employer} building customer portals across CSM, ITSM and SPM: Service Portal
-          widgets, AngularJS directives, Service Catalog experiences and integrations for managed IT, telecoms and cloud
-          providers. I build full-stack web apps with React and Next.js on the side.
+          {snYears} years at {profile.employer} developing ServiceNow applications across CSM, ITSM and SPM. My work includes customer-facing portals, backend scripting, access controls, REST API integrations, data reconciliation and workflow automation for managed IT, telecoms and cloud providers.
         </p>
         <div className="mt-10 flex animate-rise flex-col items-center justify-center gap-4 sm:flex-row">
           <Link href="/#projects" className="btn btn-primary w-full sm:w-auto">
