@@ -11,18 +11,10 @@ export default function About() {
         </h2>
         <div className="space-y-4 text-lg leading-relaxed">
           <p>
-            I&apos;m a ServiceNow developer at {profile.employer}. For the past {snYears} years I&apos;ve built
-            self-service portals for the business customers of managed IT, telecoms and cloud providers, across Customer
-            Service Management, IT Service Management and Strategic Portfolio Management: cases, incidents, problems,
-            changes, requests, demands, projects and time cards. Most of my work lives in Service Portal: custom
-            widgets, reusable AngularJS directives, record producers, decision trees, integrations with the tools those
-            customers already use, and the Script Includes and ACLs that keep each customer account&apos;s data
-            separate.
+            I&apos;m a Senior ServiceNow Portal Developer at {profile.employer}, with {snYears} years of experience building and supporting enterprise B2B applications for managed IT, telecoms and cloud providers. My work spans front-end and back-end development across Customer Service Management, IT Service Management and Strategic Portfolio Management: customer portals, cases, incidents, problems, changes, requests, demands, projects and time cards. I build custom Service Portal widgets, reusable AngularJS components, Script Includes and platform logic, and work with ACLs and domain-aware data access to keep customer information properly separated.
           </p>
           <p>
-            I care about the details users notice: fast, accessible interfaces that work with a keyboard and a screen
-            reader, and themes that match each client&apos;s brand. I&apos;m a ServiceNow Certified System
-            Administrator.
+            I also work with REST integrations and automation. Examples include retrieving invoice data from an external billing API using API-key authentication, consuming paginated service data, mapping external account identifiers, and reconciling external records against ServiceNow CMDB data. I focus on maintainable implementations, clear error handling and making the results useful to the people supporting the service. I&apos;m a ServiceNow Certified System Administrator.
           </p>
           <p>
             I came to software from a different direction. I spent years as a sports professional for international
@@ -31,8 +23,7 @@ export default function About() {
             FTN Informatika in Novi Sad, freelanced building React and Next.js sites, and joined POPX in 2022.
           </p>
           <p>
-            Outside work I still build full-stack apps with Next.js, TypeScript and PostgreSQL. I speak Serbian, English
-            and Spanish.
+            Alongside my ServiceNow work, I build full-stack applications with Next.js, TypeScript and PostgreSQL. I&apos;m interested in the wider systems engineering space: integrations, workflow automation, SaaS platforms and the way business systems exchange reliable data. I speak Serbian, English and Spanish.
           </p>
         </div>
         <Link
