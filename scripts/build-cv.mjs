@@ -13,11 +13,7 @@ const pdfPath = `${root}public/assets/jovan-cv.pdf`;
 
 const PHONE = { display: "+381 64 936 8989", href: "tel:+381649368989" };
 
-const SUMMARY = `ServiceNow developer with ${snYears} years building B2B customer-service portals across CSM, ITSM
-and SPM (cases, incidents, problems, changes, requests, demands, projects and time cards) for managed IT, telecoms and
-cloud providers. I build Service Portal widgets and reusable AngularJS directives, server- and client-side scripts,
-integrations and live dashboards, with a focus on accessible, multi-tenant and maintainable solutions. Background in
-full-stack web development with React, Next.js and Node.js.`;
+const SUMMARY = `Senior ServiceNow Portal Developer with ${snYears} years of experience building enterprise B2B applications for managed IT, telecoms and cloud providers. Experienced across CSM, ITSM and SPM, with hands-on front-end and back-end development using JavaScript, AngularJS, Service Portal widgets, Script Includes, Business Rules, ACLs and Flow Designer. Practical REST integration experience includes API-key authenticated billing requests, paginated API consumption, JSON processing, external account mapping and data reconciliation. Background in full-stack development with React, Next.js and Node.js.`;
 
 const WEB_SKILLS = [
   "JavaScript",
