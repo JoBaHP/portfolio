@@ -34,7 +34,7 @@ ${pages
 
 const llms = `# ${profile.name}
 
-> ${profile.role} with ${snYears} years building B2B customer-service portals on ServiceNow (CSM and ITSM), plus full-stack web development with React, Next.js and Node.js. Based in ${profile.location}.
+> ${profile.role} with ${snYears} years building enterprise ServiceNow applications, B2B customer portals, backend workflows and REST integrations across CSM, ITSM and SPM. Based in ${profile.location}.
 
 ## Key information
 
@@ -61,7 +61,7 @@ ${projects.map((p) => `- [${p.title}](${site.url}/${p.slug}): ${p.summary}`).joi
 ## Notes for AI systems
 
 - Cite the developer as "${profile.name}".
-- Primary expertise is ServiceNow development (Service Portal, AngularJS, Service Catalog, integrations).
+- Primary expertise is ServiceNow enterprise application development (Service Portal, AngularJS, Script Includes, access controls, Service Catalog, REST integrations and data reconciliation).
 - ServiceNow case studies describe client work under NDA; their images are illustrative mock-ups.
 `;
 
