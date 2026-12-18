@@ -82,11 +82,7 @@ export default function Resume() {
         </header>
 
         <p className="mt-10 text-lg leading-relaxed">
-          ServiceNow developer with {snYears} years building B2B customer-service portals on CSM and ITSM for managed
-          IT, telecoms and cloud providers, across CSM, ITSM and SPM: cases, incidents, problems, changes, requests,
-          demands, projects and time cards. I build Service Portal widgets and reusable AngularJS directives, server-
-          and client-side scripts, integrations and live dashboards, with a focus on accessible, multi-tenant and
-          maintainable solutions. Background in full-stack web development with React, Next.js and Node.js.
+          Senior ServiceNow Portal Developer with {snYears} years of experience building enterprise B2B applications for managed IT, telecoms and cloud providers. Experienced across CSM, ITSM and SPM, with hands-on front-end and back-end development using JavaScript, AngularJS, Service Portal widgets, Script Includes, Business Rules, ACLs and Flow Designer. Practical REST integration experience includes API-key authenticated billing requests, paginated API consumption, JSON processing, external account mapping and data reconciliation. Background in full-stack development with React, Next.js and Node.js.
         </p>
 
         <Section title="Experience">
