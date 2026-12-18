@@ -18,15 +18,15 @@ export const snYears = `${yearsSince(SERVICENOW_START)}+`;
 
 export const site = {
   url: "https://jovanportfolio.netlify.app",
-  title: "Jovan Raosavljevic | ServiceNow Developer",
-  description: `ServiceNow developer with ${snYears} years building customer-service portals across CSM, ITSM and SPM, Service Catalog experiences and integrations on the ServiceNow platform. Based in Novi Sad, Serbia.`,
+  title: "Jovan Raosavljevic | Senior ServiceNow Developer & Integrations",
+  description: `Senior ServiceNow Portal Developer with ${snYears} years of experience building enterprise customer portals, backend applications, REST API integrations and automation across CSM, ITSM and SPM. Based in Novi Sad, Serbia.`,
   image: "/assets/portrait.jpg",
 };
 
 export const profile = {
   name: "Jovan Raosavljevic",
   firstName: "Jovan",
-  role: "ServiceNow Developer",
+  role: "Senior ServiceNow Portal Developer",
   location: "Novi Sad, Serbia",
   email: "raosavljevicjovan.jr@gmail.com",
   cv: "/assets/jovan-cv.pdf",
@@ -51,13 +51,13 @@ export const experience = [
   {
     period: "Oct 2022 – Present",
     company: "POPX UK",
-    role: "ServiceNow Developer",
+    role: "Senior ServiceNow Portal Developer",
     summary:
       "Building B2B customer-service portals on ServiceNow (CSM, ITSM & SPM) for managed IT, telecoms and cloud providers.",
     highlights: [
       {
         label: "Service Portal",
-        text: "Lead end-to-end development of client portals, contributing to the shared component library behind 10+ portals: custom widgets and reusable AngularJS directives (validated form controls, tabs, filters, pagination, attachments).",
+        text: "Develop and maintain B2B customer portals and contribute to the shared component library behind 10+ portals: custom widgets and reusable AngularJS directives for validated forms, tabs, filters, pagination and attachments.",
       },
       {
         label: "CSM",
@@ -81,7 +81,7 @@ export const experience = [
       },
       {
         label: "Integrations",
-        text: "Salesforce, Stripe, Twilio, Slack and monitoring platforms, with live Highcharts dashboards for invoices, SD-WAN, firewall, backup and disaster recovery.",
+        text: "Build and maintain REST integrations with external CRM, billing, payment, messaging and monitoring platforms, including Salesforce, Stripe, Twilio and Slack; surface invoice and service-health data through Highcharts dashboards. Hands-on work also includes API-key authenticated invoice retrieval, paginated API consumption, JSON response handling, and reconciling external service/account data against ServiceNow records.",
       },
       {
         label: "UI & accessibility",
@@ -232,6 +232,9 @@ export const servicenowSkillGroups = [
       "Company masquerading",
       "Notifications & email scripts",
       "REST integrations",
+      "API authentication, query parameters and pagination",
+      "JSON data mapping and reconciliation",
+      "Integration troubleshooting and response handling",
     ],
     cvItems: [
       "Script Includes",
@@ -332,13 +335,17 @@ export const projects = [
     image: "/assets/projects/sn-integrations.svg",
     illustrative: true,
     summary:
-      "Bringing CRM, finance, payment and monitoring data into the customer portal, so customers see invoices, service health and backups in one place.",
+      "REST API integrations that bring billing, CRM and operational data into ServiceNow, plus reconciliation processes that identify differences between external platforms and ServiceNow records.",
     overview:
-      "Customers of managed service providers usually log in to several tools to check invoices, network health or backups. These portal features pull that data into ServiceNow through configurable connectors and show it on live dashboards next to their cases and orders.",
+      "Customers of managed service providers often need information spread across billing, CRM and monitoring platforms. ServiceNow integrations bring relevant data into the customer portal, while backend reconciliation compares records across systems to identify account or service mismatches. The work combines API communication, data mapping, pagination, response handling and clear reporting of discrepancies.",
     highlights: [
-      "Configurable connector classes (Script Includes), so each client portal can switch integrations on or off without code changes.",
+      "Configurable connector classes (Script Includes) that allow integrations to be enabled or disabled per client without changing shared portal code.",
+      "Billing REST API operations to retrieve invoice lists and invoice details, using API-key authentication, configurable filters, sorting, offset/limit parameters and JSON response metadata.",
+      "Paginated retrieval of external service records, mapping external account identifiers to ServiceNow accounts, and comparing them with active CMDB configuration items.",
+      "Consolidated mismatch reporting; a separate ServiceNow incident-creation method can be invoked by the calling process when appropriate.",
       "Invoice, credit-note and order views from CRM and finance platforms such as Salesforce.",
       "Stripe checkout for payments made from the portal.",
+      "Integration response handling and exception logging; retry policies and automated alerting are not claimed as part of these examples.",
       "Live Highcharts dashboards for network, SD-WAN, firewall, backup and disaster-recovery monitoring.",
       "Messaging integrations with Twilio and Slack.",
     ],
