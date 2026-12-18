@@ -70,7 +70,7 @@ export default function Contact() {
           <h3 className="mt-6 text-2xl">{profile.name}</h3>
           <p className="font-medium text-brand dark:text-brand-2">{profile.role}</p>
           <p className="mt-4">
-            I&apos;m open to ServiceNow and full-stack roles and to freelance projects. Send me a message, or email me
+            I&apos;m interested in senior ServiceNow development and broader systems engineering opportunities involving integrations and automation. I&apos;m also available for selected freelance projects. Contact me here or email me
             directly at{" "}
             <a
               href={`mailto:${profile.email}`}
